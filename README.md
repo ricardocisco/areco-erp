@@ -6,11 +6,10 @@ Um assistente de IA para a área de relatórios. A analista descreve o que preci
 
 | | |
 | --- | --- |
-| 🎥 **Vídeo (até 10 min)** | _adicione o link aqui_ |
 | 🖥️ **Protótipo online** | [ricardocisco.github.io/areco-erp](https://ricardocisco.github.io/areco-erp/) (veja [Publicar](#publicar)) |
 | 📄 **Discovery completo** | [`docs/discovery.md`](docs/discovery.md) |
 
-> **Sobre o vídeo:** foi gravado **sem narração**. No dia da entrega eu não estava em casa e não tive como gravar com voz dentro do prazo. O vídeo mostra só o protótipo funcionando, na ordem do [Roteiro de demonstração](#14-roteiro-de-demonstração): os pedidos digitados ao assistente e as respostas na tela fazem o papel da narração. O porquê de cada decisão está neste README. Regravar com narração é a primeira prioridade para continuar (veja a [seção 16](#16-o-que-faria-com-mais-tempo)).
+> **Sobre o vídeo:** Não consegui reproduzir o vídeo a tempo, tive um contra tempo que me impossibilitou a entrega e registro, mas deixei o passo a passo corretamente de como funciona na [Roteiro de demonstração](#14-roteiro-de-demonstração).
 
 ## Sumário
 
@@ -46,11 +45,11 @@ Um assistente de IA para a área de relatórios. A analista descreve o que preci
 
 A plataforma promete que a empresa adapte o sistema sozinha. Mas quem pede relatório é a analista de negócio, que não escreve SQL. Na prática, ela depende de um consultor.
 
-**Em uma frase:** hoje a segurança existe porque quase ninguém consegue mexer. A proposta é que mais gente consiga mexer **sem que a segurança diminua**.
-
 O problema não é só do Comercial: as ferramentas de relatório pertencem à plataforma e são as mesmas em todos os módulos. Por isso o protótipo tem dados de Comercial, Financeiro e Estoque.
 
 O mesmo vale para a camada de plataforma ao redor dos relatórios: automações, integrações e permissões também ficam na mão de poucos. Depois de resolver os relatórios, levei o mesmo padrão (o agente prepara, a pessoa decide, tudo registrado) para essas telas.
+
+**Obs:**com mais tempo gostaria de explorar um agente que lida somente com querys no SQL (como querys são custosas, qualquer erro de um agente poderia criar um grande problema para a empresa, algo que não foi abordado e estudado nesse projeto)
 
 ## 2. Para quem
 
@@ -352,13 +351,10 @@ Uns 5 minutos para o núcleo (passos 1 a 12) e mais 5 para a plataforma e a expo
 
 ## 15. Como usei IA e o que precisei corrigir
 
-> _Revise esta seção com a sua experiência: ela precisa refletir o seu processo._
-
-Usei o Claude como par em todas as etapas:
+Usei o Claude como par e review nas etapas, desde a arquiteturação, planejamento a execução a partir da ideia que tive.
 
 - **Discovery:** analisar a demo quadro a quadro (o vídeo não tem narração), levantar referências e estruturar o documento. As decisões de recorte foram minhas e mudaram durante a conversa. Por exemplo, comecei pensando num assistente para o ERP inteiro e reduzi para relatórios. Também deixei claro que o problema é da plataforma, e não só do Comercial.
 - **Código:** a primeira versão do sistema de design, das regras e das telas, a partir do plano do discovery.
-- **Visual:** a primeira versão tinha cara de app de chat, com destaque roxo. Pedi a troca para uma linguagem de ERP (azul institucional, menu lateral, tabelas densas), feita só pelos tokens e pela moldura.
 - **Revisão:** capturas de tela automáticas do fluxo inteiro, em todos os perfis, para achar problemas.
 
 Onde precisei corrigir:
@@ -379,15 +375,9 @@ Onde precisei corrigir:
 
 Em ordem de prioridade:
 
-1. **Vídeo com narração:** regravar o vídeo explicando em voz o problema, as descobertas e cada decisão enquanto o protótipo roda. O vídeo entregue é sem som, pelo motivo explicado no topo.
+1. **Vídeo com narração:** gravar o vídeo explicando em voz o problema, as descobertas e cada decisão enquanto o protótipo roda.
 2. **Entrevistas** com 3 a 5 analistas e 2 consultores, e um teste de usabilidade com as três tarefas da hipótese.
 3. **Modelo de linguagem de verdade** no lugar das regras, com o catálogo de campos como contexto, saída estruturada validada contra o catálogo e um conjunto de avaliação com pedidos reais.
-4. **Fila de aprovação** para mudanças compartilhadas: a analista propõe e o consultor aprova, em vez de só bloquear.
-5. **Revisão de duplicatas em lote** para o consultor: agrupar, escolher o oficial e arquivar os demais, com desfazer.
-6. Levar o mesmo padrão (buscar, explicar, rascunhar, revisar, aplicar) para **cadastro de telas e campos**.
-7. **Integrações reais** com OAuth, envio de verdade e um painel de execuções por canal, e **revisão periódica de acessos** (quem tem o quê, avisos antes de vencer).
-8. **Notificações** no sino da barra superior: pedido de acesso para responder, envio esperando aprovação, integração com erro e acesso perto de vencer.
-9. Testes de interface ponta a ponta e auditoria de acessibilidade (WCAG 2.1 AA).
 
 ## Dados
 
