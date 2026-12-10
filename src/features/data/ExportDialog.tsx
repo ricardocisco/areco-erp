@@ -1,15 +1,17 @@
 import { useCallback, useRef, useState } from 'react';
 import { Download, Lock, RotateCcw } from 'lucide-react';
 import { Badge, Button, Callout, Checkbox, Dialog, Label, useToast } from '../../design-system';
-import { download, toCsv, type CsvColumn, type CsvRow } from '../../lib/dataQueries';
+import type { CsvColumn, CsvRow } from '../../lib/dataQueries';
+import { EXPORT_FORMATS, EXPORT_FORMAT_ORDER, buildExportFile, downloadBlob, fileName, type ExportDocument, type ExportFormat } from '../../lib/exportFiles';
 import { plural } from '../../lib/format';
 import { canExportPersonalData } from '../../lib/permissions';
-import { SaveError, useStore } from '../../state/store';
-import type { DataKind } from '../agent/parse';
+import { SaveError, useStore, type ExportKind } from '../../state/store';
 
 export interface ExportColumn extends CsvColumn {
   personal?: boolean;
 }
+
+export type ExportHeader = Pick<ExportDocument, 'title' | 'source' | 'details' | 'totalRows' | 'groupBy'>;
 
 export const EXPORT_PURPOSES = ['Campanha comercial', 'Atualização cadastral', 'Cobrança', 'Atendimento a cliente', 'Análise interna'];
 
@@ -20,15 +22,19 @@ const selectClass =
 export function ExportDialog({
   onClose,
   kind,
+  reportId,
   dataset,
-  filename,
+  filenameBase,
+  header,
   columns,
   rows,
 }: {
   onClose: () => void;
-  kind: DataKind;
+  kind: ExportKind;
+  reportId?: string;
   dataset: string;
-  filename: string;
+  filenameBase: string;
+  header: ExportHeader;
   columns: ExportColumn[];
   rows: CsvRow[];
 }) {
@@ -38,6 +44,7 @@ export function ExportDialog({
   const selectable = columns.filter((c) => !c.personal || personalExport.allowed);
   const [selected, setSelected] = useState<string[]>(selectable.map((c) => c.id));
   const [reason, setReason] = useState('');
+  const [format, setFormat] = useState<ExportFormat>('xlsx');
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const busyRef = useRef(false);
@@ -59,9 +66,25 @@ export function ExportDialog({
     if (!ready) return;
     setBusy(true);
     setError(null);
+    const filename = fileName(filenameBase, format);
     try {
+      let file: Blob;
+      try {
+        file = await buildExportFile(format, {
+          ...header,
+          generatedBy: store.user.name,
+          generatedAt: new Date(),
+          columns: chosen,
+          rows,
+          personalPurpose: hasPersonal ? reason : undefined,
+        });
+      } catch {
+        throw new SaveError(`Não consegui montar o arquivo ${EXPORT_FORMATS[format].label}. Nada foi exportado. Tente de novo ou escolha outro formato.`);
+      }
       await store.logExport({
         kind,
+        reportId,
+        format,
         dataset,
         filename,
         rows: rows.length,
@@ -69,10 +92,10 @@ export function ExportDialog({
         personal: hasPersonal,
         reason: hasPersonal ? reason : undefined,
       });
-      const delivered = download(filename, toCsv(chosen, rows));
+      const delivered = downloadBlob(filename, file);
       toast(
         delivered
-          ? { message: `Planilha ${filename} gerada com ${plural(rows.length, 'linha', 'linhas')}. A exportação foi registrada.` }
+          ? { message: `Arquivo ${filename} gerado com ${plural(rows.length, 'linha', 'linhas')}. A exportação foi registrada.` }
           : { message: 'O navegador bloqueou o download. A exportação foi registrada.', tone: 'danger' },
       );
       onClose();
@@ -86,20 +109,38 @@ export function ExportDialog({
     <Dialog
       open
       onClose={requestClose}
-      title="Exportar planilha"
-      description={`${dataset} · ${plural(rows.length, 'linha', 'linhas')} · arquivo CSV (abre no Excel)`}
+      title="Exportar"
+      description={`${dataset} · ${plural(rows.length, 'linha', 'linhas')}`}
       footer={
         <>
           <Button variant="ghost" onClick={onClose} disabled={busy}>
             Cancelar
           </Button>
           <Button variant="primary" icon={<Download className="h-4 w-4" />} loading={busy} disabled={!ready} onClick={submit}>
-            Exportar {plural(rows.length, 'linha', 'linhas')}
+            Gerar {EXPORT_FORMATS[format].label.split(' ')[0]}
           </Button>
         </>
       }
     >
       <div className="space-y-4">
+        <fieldset>
+          <legend className="mb-2 text-sm font-medium text-text">Formato</legend>
+          <div role="radiogroup" aria-label="Formato" className="grid gap-2 sm:grid-cols-3">
+            {EXPORT_FORMAT_ORDER.map((id) => (
+              <label
+                key={id}
+                className={`cursor-pointer rounded-md border px-3 py-2 transition-colors ${format === id ? 'border-primary bg-primary-soft' : 'border-border hover:border-border-strong'}`}
+              >
+                <span className="flex items-center gap-2">
+                  <input type="radio" name="export-format" className="h-4 w-4 accent-primary" checked={format === id} disabled={busy} onChange={() => setFormat(id)} />
+                  <span className="text-base font-medium text-text">{EXPORT_FORMATS[id].label}</span>
+                </span>
+                <span className="mt-1 block text-xs text-text-muted">{EXPORT_FORMATS[id].description}</span>
+              </label>
+            ))}
+          </div>
+        </fieldset>
+
         <fieldset>
           <legend className="mb-2 text-sm font-medium text-text">Colunas do arquivo</legend>
           <div className="space-y-2">

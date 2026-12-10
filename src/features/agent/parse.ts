@@ -243,7 +243,7 @@ function detectClients(t: string, prompt: string): DataQueryOf<'clients'> | null
     const verb = personalLabels.length > 1 ? 'são dados pessoais' : 'é dado pessoal';
     assumptions.push(`${list[0].toUpperCase()}${list.slice(1)} ${verb} (LGPD): aparece${personalLabels.length > 1 ? 'm' : ''} conforme o seu perfil, e exportar pede finalidade e confirmação.`);
   }
-  if (wantsExport) assumptions.push('Não gerei o arquivo: mostro os dados aqui e você exporta em "Exportar planilha", escolhendo as colunas.');
+  if (wantsExport) assumptions.push('Não gerei o arquivo: mostro os dados aqui e você exporta em "Exportar", escolhendo o formato (Excel, PDF ou CSV) e as colunas.');
 
   return { kind: 'clients', ramo, onlyActive, fieldIds, wantsExport, prompt, assumptions };
 }
@@ -277,7 +277,7 @@ export const DATA_INTENTS: { [K in DataKind]: DataIntent<DataQueryOf<K>> } = {
         'Abri o resultado ao lado, em modo somente leitura: nada foi alterado.';
       const personal = query.fieldIds.some(isPersonalField);
       if (personal && !canSeePersonalData(user).allowed) return `${found} Os contatos aparecem mascarados para o seu perfil e não podem ser exportados.`;
-      return `${found} Não gerei arquivo: para baixar, use "Exportar planilha". Você escolhe as colunas${personal ? ', informa a finalidade' : ''} e confirma, e a exportação fica registrada.`;
+      return `${found} Não gerei arquivo: para baixar, use "Exportar". Você escolhe o formato (Excel, PDF ou CSV), as colunas${personal ? ', informa a finalidade' : ''} e confirma, e a exportação fica registrada.`;
     },
   },
 };

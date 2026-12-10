@@ -11,6 +11,7 @@ import { ENTITY } from '../data/catalog';
 import { SEED_AUDIT, SEED_QUERIES, SEED_REPORTS } from '../data/seed';
 import type { AuditAction, AuditEntry, DraftSpec, GroupId, QueryDef, Report, User } from '../data/types';
 import type { DataKind } from '../features/agent/parse';
+import type { ExportFormat } from '../lib/exportFiles';
 import { canExportPersonalData } from '../lib/permissions';
 import { usePlatformState, type PlatformState } from './platform';
 
@@ -27,11 +28,15 @@ export interface DemoSettings {
 
 export type UndoToken = number;
 
+export type ExportKind = DataKind | 'relatorio';
+
 export interface ExportEntry {
   id: string;
   at: string;
   actorId: string;
-  kind: DataKind;
+  kind: ExportKind;
+  reportId?: string;
+  format: ExportFormat;
   dataset: string;
   filename: string;
   rows: number;

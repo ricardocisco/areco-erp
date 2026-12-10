@@ -245,25 +245,6 @@ export function toCsv(columns: CsvColumn[], rows: CsvRow[]): string {
   return `﻿${[header, ...body].join('\r\n')}\r\n`;
 }
 
-export function download(filename: string, content: string, mimeType = 'text/csv;charset=utf-8'): boolean {
-  if (typeof document === 'undefined' || typeof URL === 'undefined' || typeof URL.createObjectURL !== 'function') return false;
-  try {
-    const link = document.createElement('a');
-    if (!('download' in link)) return false;
-    const url = URL.createObjectURL(new Blob([content], { type: mimeType }));
-    link.href = url;
-    link.download = filename;
-    link.style.display = 'none';
-    document.body.appendChild(link);
-    link.click();
-    link.remove();
-    window.setTimeout(() => URL.revokeObjectURL(url), 1000);
-    return true;
-  } catch {
-    return false;
-  }
-}
-
 export function slug(text: string): string {
   return normalize(text)
     .replace(/[^a-z0-9]+/g, '-')

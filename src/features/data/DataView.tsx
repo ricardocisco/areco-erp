@@ -179,7 +179,7 @@ function LoadingBlock() {
 function ExportButton({ onClick, emphasized }: { onClick: () => void; emphasized?: boolean }) {
   return (
     <Button variant={emphasized ? 'primary' : 'secondary'} icon={<Download className="h-4 w-4" />} onClick={onClick}>
-      Exportar planilha
+      Exportar
     </Button>
   );
 }
@@ -347,7 +347,17 @@ function ClosingBody({ query }: { query: DataQueryOf<'closing'> }) {
           onClose={() => setExportOpen(false)}
           kind="closing"
           dataset={`Fechamento · ${describePeriod(period)}`}
-          filename={`fechamento-${period.start.slice(0, 7)}.csv`}
+          filenameBase={`fechamento-${period.start.slice(0, 7)}`}
+          header={{
+            title: `Fechamento Mensal Gerencial · ${describePeriod(period)}`,
+            source: 'Fonte: "Fechamento Mensal Gerencial" (41200), relatório oficial, lido em modo somente leitura.',
+            details: [
+              `Período: ${formatDay(period.start)} a ${formatDay(period.end)}${period.partial ? ' (mês em andamento, números parciais)' : ''}.`,
+              `Variação sobre ${compared.sentence}. Base: ${plural(closing.count, 'lançamento', 'lançamentos')}.`,
+              `Resultado: ${formatMoney(totals.resultado)} · margem de ${formatPercent(totals.margem)}.`,
+            ],
+            totalRows: exportRows.flatMap((row, index) => (row.tipo === 'Total' ? [index] : [])),
+          }}
           columns={CLOSING_COLUMNS(period.label, compared.column)}
           rows={exportRows}
         />
@@ -473,7 +483,15 @@ function ClientsBody({ query }: { query: DataQueryOf<'clients'> }) {
           onClose={() => setExportOpen(false)}
           kind="clients"
           dataset={`Clientes · ${ramoLabel}${onlyActive ? ' · só ativos' : ''}`}
-          filename={`clientes-${slug(query.ramo ?? 'todos')}-${todayIso()}.csv`}
+          filenameBase={`clientes-${slug(query.ramo ?? 'todos')}-${todayIso()}`}
+          header={{
+            title: `Clientes · ${query.ramo ?? 'todos os ramos'}`,
+            source: 'Fonte: "Cadastro de Clientes por Ramo" (10050), cadastro oficial, lido em modo somente leitura.',
+            details: [
+              `Filtros: ramo ${query.ramo ?? 'todos'}; situação ${onlyActive ? 'só ativos' : 'ativos, inativos e bloqueados'}.`,
+              `${plural(clients.length, 'cliente', 'clientes')} em ${formatDay(todayIso())}.`,
+            ],
+          }}
           columns={exportColumns}
           rows={exportRows}
         />
