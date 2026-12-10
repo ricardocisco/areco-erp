@@ -10,7 +10,7 @@ Um assistente de IA para a área de relatórios. A analista descreve o que preci
 | 🖥️ **Protótipo online** | [ricardocisco.github.io/areco-erp](https://ricardocisco.github.io/areco-erp/) (veja [Publicar](#publicar)) |
 | 📄 **Discovery completo** | [`docs/discovery.md`](docs/discovery.md) |
 
-> **Sobre o vídeo:** foi gravado **sem narração**. No dia da entrega eu não estava em casa e não tive como gravar com voz dentro do prazo. Para o vídeo explicar mesmo assim, ele alterna trechos deste README (problema, descobertas, divisão entre pessoa e IA, decisões) com o protótipo funcionando, na ordem do [Roteiro de demonstração](#14-roteiro-de-demonstração). Regravar com narração é a primeira prioridade para continuar (veja a [seção 16](#16-o-que-faria-com-mais-tempo)).
+> **Sobre o vídeo:** foi gravado **sem narração**. No dia da entrega eu não estava em casa e não tive como gravar com voz dentro do prazo. O vídeo mostra só o protótipo funcionando, na ordem do [Roteiro de demonstração](#14-roteiro-de-demonstração): os pedidos digitados ao assistente e as respostas na tela fazem o papel da narração. O porquê de cada decisão está neste README. Regravar com narração é a primeira prioridade para continuar (veja a [seção 16](#16-o-que-faria-com-mais-tempo)).
 
 ## Sumário
 
