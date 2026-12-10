@@ -2,7 +2,7 @@
 
 > Desafio de produto · Design Engineer — discovery e protótipo funcional para levar IA a uma plataforma de customização de ERP.
 
-Um assistente de IA para a área de relatórios. A analista descreve o que precisa em português. O agente procura um relatório que já exista, explica o que cada um mostra e, se nenhum servir, monta um rascunho para ela revisar. Qualquer pessoa também pode pedir dados prontos ("fechamento financeiro do mês passado", "clientes que são postos de combustível") e recebe o resultado na tela, lido dos relatórios oficiais. A camada de plataforma também funciona: dá para configurar agentes, criar automações executadas por eles, conectar integrações e liberar acessos, tudo com dados fictícios. **O agente nunca salva, publica, exporta, ativa automações ou muda permissões: essas decisões são sempre da pessoa.**
+Um assistente de IA para a área de relatórios. A analista descreve o que precisa em português. O agente procura um relatório que já exista, explica o que cada um mostra e, se nenhum servir, monta um rascunho para ela revisar. Qualquer pessoa também pode pedir dados prontos ("fechamento financeiro do mês passado", "clientes que são postos de combustível") e recebe o resultado na tela, lido dos relatórios oficiais, e exportar em Excel, PDF ou CSV já formatados. A camada de plataforma também funciona: dá para configurar agentes, criar automações executadas por eles, conectar integrações e liberar acessos, tudo com dados fictícios. **O agente nunca salva, publica, exporta, ativa automações ou muda permissões: essas decisões são sempre da pessoa.**
 
 | | |
 | --- | --- |
@@ -48,6 +48,8 @@ A plataforma promete que a empresa adapte o sistema sozinha. Mas quem pede relat
 
 O problema não é só do Comercial: as ferramentas de relatório pertencem à plataforma e são as mesmas em todos os módulos. Por isso o protótipo tem dados de Comercial, Financeiro e Estoque.
 
+O mesmo vale para a camada de plataforma ao redor dos relatórios: automações, integrações e permissões também ficam na mão de poucos. Depois de resolver os relatórios, levei o mesmo padrão (o agente prepara, a pessoa decide, tudo registrado) para essas telas.
+
 ## 2. Para quem
 
 | | Marina, analista comercial (principal) | Rafael, consultor de implantação |
@@ -57,7 +59,7 @@ O problema não é só do Comercial: as ferramentas de relatório pertencem à p
 | Dor hoje | Não sabe se o relatório já existe, não entende o gerador e tem medo de estragar algo. | Ajustes pequenos e duplicatas que ninguém mantém. |
 | Não pode perder | Controle sobre o que salva e quem vê. | Acesso direto ao SQL e ao editor avançado. |
 
-Um terceiro perfil, **João (vendedor)**, só consulta. Ele aparece no protótipo para mostrar como a mesma tela muda conforme a permissão. **Paulo (analista financeiro)** mostra o lado do Financeiro: vê o fechamento e o limite de crédito, mas não os relatórios só do Comercial.
+Dois perfis completam a demonstração. **João (vendedor)** só consulta: mostra como a mesma tela muda conforme a permissão, com contatos mascarados e sem automações. **Paulo (analista financeiro)** mostra o lado do Financeiro: vê o fechamento e o limite de crédito, libera os acessos financeiros e aprova os envios do Agente financeiro, mas não vê os relatórios só do Comercial. O Rafael, como consultor, também conecta integrações e libera qualquer acesso.
 
 São proto-personas, montadas a partir do enunciado e do vídeo, sem entrevistas. Validá-las seria o primeiro passo com mais tempo.
 
@@ -85,8 +87,11 @@ A análise completa, com a evidência de cada dor, está em [`docs/discovery.md`
 | Buscas que terminam em relatório existente | Menos duplicatas | Crescer mês a mês |
 | Rascunhos do agente aceitos sem grandes edições | Qualidade da IA | Acompanhar; se cair, revisar |
 | Relatórios quebrados após mudança em consulta compartilhada | Segurança | Zero |
+| Acessos liberados com prazo, em vez de mudança de perfil | Menos acesso sobrando | A maior parte dos casos pontuais |
+| Envios de automação descartados na aprovação | Qualidade do agente | Cair mês a mês; se subir, revisar as instruções |
+| Automações paradas por canal ou permissão sem ninguém perceber | Confiabilidade | Zero: todo erro aparece no menu e na automação |
 
-As metas são pontos de partida, não números medidos. Antes de construir de verdade, eu faria um teste de usabilidade com 5 analistas em três tarefas: achar, entender e criar um relatório.
+As metas são pontos de partida, não números medidos. Antes de construir de verdade, eu faria um teste de usabilidade com 5 analistas em três tarefas: achar, entender e criar um relatório. Para a plataforma, mais duas: pedir um acesso e agendar um envio pelo agente.
 
 ## 5. A proposta
 
@@ -285,7 +290,7 @@ docs/
 ```
 
 - **Regras separadas da interface:** tudo em `src/lib` é TypeScript puro, sem React, testado isoladamente em [`src/lib/rules.test.ts`](src/lib/rules.test.ts).
-- **O agente só tem ferramentas de leitura:** [`AgentContext.tsx`](src/features/agent/AgentContext.tsx) expõe buscar, explicar e montar rascunho. Não existe nenhum caminho do agente até `createReport` ou `setAccess`.
+- **O agente só tem ferramentas de leitura:** [`AgentContext.tsx`](src/features/agent/AgentContext.tsx) expõe buscar, explicar, montar rascunho de relatório, consultar dados e montar rascunho de automação. Não existe nenhum caminho do agente até `createReport`, `setAccess`, `saveAutomation`, `grantAccess` ou `logExport`.
 - **Toda mudança passa por um só ponto:** o `commit` do [store](src/state/store.tsx) guarda o estado anterior (desfazer), registra no histórico e simula a falha quando o modo demonstração pede.
 - **Dados de amostra determinísticos:** a prévia usa um gerador com semente e aplica os filtros de verdade, então a demonstração é sempre igual.
 - **Consultas de dados extensíveis:** [`src/lib/dataQueries.ts`](src/lib/dataQueries.ts) tem as funções de leitura (período, fechamento, clientes, máscara, CSV), sem React e sem escrita. Um novo tipo de consulta (por exemplo, "materiais parados há mais de 90 dias") entra com uma intenção em [`parse.ts`](src/features/agent/parse.ts), uma função de leitura em `dataQueries.ts`, uma regra em `permissions.ts` e uma visualização em [`DataView.tsx`](src/features/data/DataView.tsx). O fluxo do agente, a exportação e o registro não mudam.
@@ -318,7 +323,9 @@ O protótipo está publicado no GitHub Pages em [ricardocisco.github.io/areco-er
 
 ## 14. Roteiro de demonstração
 
-Uns 5 minutos para ver tudo:
+Uns 5 minutos para o núcleo (passos 1 a 12) e mais 5 para a plataforma e a exportação (13 a 17). Os dados voltam ao início em **Demonstração → Restaurar dados iniciais**.
+
+**Relatórios e consultas**
 
 1. **Catálogo (Marina):** veja o aviso de relatórios parecidos e os selos de oficial. Busque "inadimplência" para ver o estado vazio. Use o menu lateral para filtrar por módulo.
 2. **Encontrar:** no assistente, clique em "Pedidos atrasados por cliente". Repare nas etapas, nas cópias agrupadas e na suposição explicada.
@@ -330,14 +337,15 @@ Uns 5 minutos para ver tudo:
 8. **Rafael (consultor):** faça o mesmo ajuste e use "Alterar o original…". Veja o registro no Histórico e a opção de restaurar.
 9. **João (vendedor):** peça "Títulos vencidos por cliente". Ele encontra e entende, mas não cria.
 10. **Explicar:** em qualquer relatório, clique em "Explicar". Ligue "Agente falha no meio da tarefa" para ver o erro.
-11. **Fechamento:** como Marina, peça "Fechamento financeiro do mês passado". O agente nega, explica o motivo e diz a quem pedir, sem procurar outro caminho. Troque para **Paulo** (a conversa é limpa) e peça de novo: o fechamento de novembro abre em modo somente leitura, com a fonte oficial, a interpretação, os KPIs e as categorias. Exporte a planilha e veja o registro. Peça "DRE deste mês" para ver o aviso de mês parcial.
+11. **Fechamento:** como Marina, peça "Fechamento financeiro do mês passado". O agente nega, explica o motivo e diz a quem pedir, sem procurar outro caminho. Troque para **Paulo** (a conversa é limpa) e peça de novo: o fechamento de novembro abre em modo somente leitura, com a fonte oficial, a interpretação, os KPIs e as categorias. Exporte em Excel ou PDF e veja o registro. Peça "DRE deste mês" para ver o aviso de mês parcial.
 12. **Exportar postos:** como Marina, peça "Exportar clientes que são postos de combustível, com situação, telefone e e-mail". Clique em "Exportar": telefone e e-mail aparecem como dado pessoal, e a finalidade é obrigatória. Troque para **João**: os contatos aparecem mascarados e as colunas pessoais ficam bloqueadas na exportação.
+
+**Plataforma e exportação**
 
 13. **Pedir acesso:** como Marina, peça "Fechamento financeiro do mês passado" e clique em "Pedir acesso" na resposta negada. Troque para **Paulo**: o menu Permissões mostra 2 pedidos. Aprove o da Marina por 30 dias. Volte para **Marina** e peça de novo: agora o fechamento abre. Em Permissões → Meus acessos, aparece quem liberou e até quando.
 14. **Automação pelo agente:** como Marina, peça "Toda segunda às 8h, me mande a carteira de pedidos por e-mail". O rascunho abre com os campos marcados com ✦, a verificação e a prévia do envio. Repare que o Paulo aparece bloqueado como destinatário: ele não vê a carteira do Comercial, e a automação não pode entregar a ele por fora. Ative e use "Executar agora".
 15. **Aprovação de envio:** como Paulo, abra Automações → "Fechamento do mês para a diretoria" → "Executar agora". O envio espera, com o texto que sairia. Aprove ou descarte.
 16. **Integração e agente (Rafael):** em Integrações, o Google Planilhas está com o acesso vencido e a automação de giro está com erro. Reconecte e veja a automação voltar a ficar ativa. Em Agentes → Agente comercial, desmarque o Microsoft Teams: o aviso lista a automação que vai parar. Em Permissões → Histórico, está tudo registrado.
-
 17. **Exportar formatado:** abra "Carteira de Pedidos por Empresa" e clique em **Exportar**. Gere o PDF (3 páginas, subtotal por empresa e total geral) e o Excel. Como Marina, exporte os postos de combustível com telefone e e-mail em PDF: o rodapé traz o aviso de LGPD com a finalidade.
 
 ## 15. Como usei IA e o que precisei corrigir
@@ -349,7 +357,7 @@ Usei o Claude como par em todas as etapas:
 - **Discovery:** analisar a demo quadro a quadro (o vídeo não tem narração), levantar referências e estruturar o documento. As decisões de recorte foram minhas e mudaram durante a conversa. Por exemplo, comecei pensando num assistente para o ERP inteiro e reduzi para relatórios. Também deixei claro que o problema é da plataforma, e não só do Comercial.
 - **Código:** a primeira versão do sistema de design, das regras e das telas, a partir do plano do discovery.
 - **Visual:** a primeira versão tinha cara de app de chat, com destaque roxo. Pedi a troca para uma linguagem de ERP (azul institucional, menu lateral, tabelas densas), feita só pelos tokens e pela moldura.
-- **Revisão:** capturas de tela automáticas do fluxo inteiro, nos três perfis, para achar problemas.
+- **Revisão:** capturas de tela automáticas do fluxo inteiro, em todos os perfis, para achar problemas.
 
 Onde precisei corrigir:
 
@@ -375,7 +383,8 @@ Em ordem de prioridade:
 4. **Revisão de duplicatas em lote** para o consultor: agrupar, escolher o oficial e arquivar os demais, com desfazer.
 5. Levar o mesmo padrão (buscar, explicar, rascunhar, revisar, aplicar) para **cadastro de telas e campos**.
 6. **Integrações reais** com OAuth, envio de verdade e um painel de execuções por canal, e **revisão periódica de acessos** (quem tem o quê, avisos antes de vencer).
-7. Testes de interface ponta a ponta e auditoria de acessibilidade (WCAG 2.1 AA).
+7. **Notificações** no sino da barra superior: pedido de acesso para responder, envio esperando aprovação, integração com erro e acesso perto de vencer.
+8. Testes de interface ponta a ponta e auditoria de acessibilidade (WCAG 2.1 AA).
 
 ## Dados
 
