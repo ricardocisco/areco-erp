@@ -15,7 +15,7 @@ export function formatValue(value: unknown, type: FieldType): string {
     case 'percent':
       return `${number.format(Math.round(Number(value) * 10) / 10)}%`;
     case 'date':
-      return date.format(new Date(String(value)));
+      return date.format(new Date(/^\d{4}-\d{2}-\d{2}$/.test(String(value)) ? `${value}T12:00:00` : String(value)));
     default:
       return String(value);
   }
