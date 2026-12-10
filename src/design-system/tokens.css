@@ -1,0 +1,62 @@
+/*
+ * Tokens de design — linguagem visual de ERP corporativo.
+ * Azul institucional para ações, cinzas frios para estrutura, barra superior escura
+ * e alta densidade de informação. Cores em canais RGB para permitir opacidade no
+ * Tailwind (bg-primary/10). Nenhum componente usa hex solto: tudo vem daqui.
+ */
+:root {
+  /* Estrutura do sistema (barra superior) */
+  --color-chrome: 30 42 56;
+  --color-chrome-hover: 44 59 77;
+  --color-chrome-text: 255 255 255;
+  --color-chrome-muted: 166 180 196;
+
+  /* Superfícies */
+  --color-canvas: 237 240 244;
+  --color-surface: 255 255 255;
+  --color-surface-muted: 245 247 250;
+  --color-border: 214 220 228;
+  --color-border-strong: 184 194 206;
+
+  /* Texto */
+  --color-text: 29 39 51;
+  --color-text-muted: 79 93 110;
+  --color-text-subtle: 122 135 150;
+  --color-text-inverse: 255 255 255;
+
+  /* Ação principal: azul institucional */
+  --color-primary: 10 91 181;
+  --color-primary-hover: 8 74 148;
+  --color-primary-soft: 230 240 251;
+
+  /*
+   * Agente: verde-azulado. Marca tudo que veio da IA e ainda não foi revisado
+   * pela pessoa. É a única cor de destaque fora do azul, e só tem esse significado.
+   */
+  --color-ai: 14 124 134;
+  --color-ai-soft: 228 244 245;
+  --color-ai-border: 160 213 217;
+
+  /* Estados */
+  --color-success: 30 123 52;
+  --color-success-soft: 231 244 234;
+  --color-warning: 168 89 0;
+  --color-warning-soft: 255 244 225;
+  --color-danger: 192 38 45;
+  --color-danger-soft: 252 235 236;
+
+  /* Tipografia: fontes de sistema, como os ERPs de mercado */
+  --font-sans: 'Segoe UI', system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: Consolas, ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+  /* Raios contidos: aparência de sistema, não de app de consumo */
+  --radius-sm: 3px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+
+  /* Sombras: só para camadas sobre o conteúdo (modais, menus, avisos) */
+  --shadow-overlay: 0 8px 24px -6px rgb(29 39 51 / 0.22), 0 2px 4px rgb(29 39 51 / 0.08);
+
+  /* Larguras da moldura */
+  --sidebar-width: 224px;
+}
