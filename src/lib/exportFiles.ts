@@ -25,7 +25,7 @@ export interface ExportDocument {
   personalPurpose?: string;
 }
 
-export const COMPANY_LINE = 'Pier ERP · Empresa Exemplo Ltda · Matriz';
+export const COMPANY_LINE = 'Areco ERP · Empresa Exemplo Ltda · Matriz';
 export const FICTIONAL_NOTE = 'Dados fictícios de demonstração.';
 
 const generatedLine = (doc: ExportDocument) =>
@@ -252,7 +252,7 @@ async function buildPdf(doc: ExportDocument): Promise<Blob> {
   });
 
   pdf.putTotalPages(totalPagesToken);
-  pdf.setProperties({ title: pdfText(doc.title), subject: pdfText(doc.source), creator: 'Pier ERP' });
+  pdf.setProperties({ title: pdfText(doc.title), subject: pdfText(doc.source), creator: 'Areco ERP' });
   return pdf.output('blob');
 }
 
