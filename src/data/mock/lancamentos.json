@@ -1,0 +1,2396 @@
+[
+  {
+    "id": "L-00001",
+    "data": "2026-09-02",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 80588 · Restaurante Reis Comércio Ltda",
+    "valor": 37285.83,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00002",
+    "data": "2026-09-02",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 91965 · Mercado Oliveira ME",
+    "valor": 51832.32,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00003",
+    "data": "2026-09-02",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 4641 · Farmácia Reis Ltda",
+    "valor": 16883.72,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00004",
+    "data": "2026-09-02",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 55741 · Batista-Silva",
+    "valor": 35130.92,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00005",
+    "data": "2026-09-03",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 65135 · Posto Nogueira S.A.",
+    "valor": 13023.17,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00006",
+    "data": "2026-09-03",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 85962 · Barros EIRELI",
+    "valor": 37842.39,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00007",
+    "data": "2026-09-04",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 53823 · Batista-Melo",
+    "valor": 13557.77,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00008",
+    "data": "2026-09-05",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 88695 · Indústria Metalúrgica Braga Comércio Ltda",
+    "valor": 19432.42,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00009",
+    "data": "2026-09-05",
+    "tipo": "Despesa",
+    "categoria": "Folha de pagamento",
+    "descricao": "Salários de agosto",
+    "valor": 231409.6,
+    "centroCusto": "Administrativo"
+  },
+  {
+    "id": "L-00010",
+    "data": "2026-09-05",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 15764 · Braga-Silva",
+    "valor": 17115.34,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00011",
+    "data": "2026-09-05",
+    "tipo": "Despesa",
+    "categoria": "Aluguel",
+    "descricao": "Aluguel do galpão e do escritório",
+    "valor": 38500,
+    "centroCusto": "Administrativo"
+  },
+  {
+    "id": "L-00012",
+    "data": "2026-09-05",
+    "tipo": "Despesa",
+    "categoria": "Fretes",
+    "descricao": "CT-e 612380 · Transportadora Souza S.A.",
+    "valor": 4583.7,
+    "centroCusto": "Logística"
+  },
+  {
+    "id": "L-00013",
+    "data": "2026-09-07",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 32819 · Moreira LTDA",
+    "valor": 23316.46,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00014",
+    "data": "2026-09-08",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 34661 · Metalúrgica Braga ME",
+    "valor": 26161.21,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00015",
+    "data": "2026-09-08",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 90520 · Construtora Nogueira Ltda",
+    "valor": 25863.52,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00016",
+    "data": "2026-09-08",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 84890 · Drogaria Saraiva S.A.",
+    "valor": 38420.35,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00017",
+    "data": "2026-09-08",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 82700 · Macedo-Souza",
+    "valor": 34174.74,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00018",
+    "data": "2026-09-09",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 69030 · Construtora Carvalho S.A.",
+    "valor": 52041.13,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00019",
+    "data": "2026-09-09",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 1187 · Restaurante Reis Comércio Ltda",
+    "valor": 4391.87,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00020",
+    "data": "2026-09-09",
+    "tipo": "Despesa",
+    "categoria": "Fretes",
+    "descricao": "CT-e 138125 · Transportadora Reis Ltda",
+    "valor": 4447.53,
+    "centroCusto": "Logística"
+  },
+  {
+    "id": "L-00021",
+    "data": "2026-09-10",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 73062 · Cantina Albuquerque Ltda",
+    "valor": 37469.59,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00022",
+    "data": "2026-09-10",
+    "tipo": "Despesa",
+    "categoria": "Impostos",
+    "descricao": "ISS",
+    "valor": 5764.94,
+    "centroCusto": "Financeiro"
+  },
+  {
+    "id": "L-00023",
+    "data": "2026-09-12",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 59444 · Construtora Silva ME",
+    "valor": 32798.52,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00024",
+    "data": "2026-09-12",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 99904 · Moreira-Souza",
+    "valor": 22611.86,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00025",
+    "data": "2026-09-12",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 83242 · Santos Comércio",
+    "valor": 27364.04,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00026",
+    "data": "2026-09-12",
+    "tipo": "Despesa",
+    "categoria": "Energia e utilidades",
+    "descricao": "Energia elétrica",
+    "valor": 17344.63,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00027",
+    "data": "2026-09-13",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 35183 · Farmácia Reis Ltda",
+    "valor": 31508.4,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00028",
+    "data": "2026-09-13",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 66222 · Pereira-Costa",
+    "valor": 34510.66,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00029",
+    "data": "2026-09-14",
+    "tipo": "Despesa",
+    "categoria": "Fretes",
+    "descricao": "CT-e 393540 · Transportadora Braga Comércio Ltda",
+    "valor": 9305.28,
+    "centroCusto": "Logística"
+  },
+  {
+    "id": "L-00030",
+    "data": "2026-09-14",
+    "tipo": "Despesa",
+    "categoria": "Fretes",
+    "descricao": "CT-e 902286 · Transportes Macedo Comércio Ltda",
+    "valor": 10987.74,
+    "centroCusto": "Logística"
+  },
+  {
+    "id": "L-00031",
+    "data": "2026-09-15",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 66143 · Transportadora Braga Comércio Ltda",
+    "valor": 12662.78,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00032",
+    "data": "2026-09-15",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 20453 · Oficina Mecânica Pereira ME",
+    "valor": 24398.35,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00033",
+    "data": "2026-09-15",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 5171 · Mercado Carvalho ME",
+    "valor": 11396.55,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00034",
+    "data": "2026-09-15",
+    "tipo": "Receita",
+    "categoria": "Receitas financeiras",
+    "descricao": "Juros recebidos de clientes",
+    "valor": 910.54,
+    "centroCusto": "Financeiro"
+  },
+  {
+    "id": "L-00035",
+    "data": "2026-09-15",
+    "tipo": "Despesa",
+    "categoria": "Energia e utilidades",
+    "descricao": "Água e esgoto",
+    "valor": 2632.89,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00036",
+    "data": "2026-09-15",
+    "tipo": "Despesa",
+    "categoria": "Despesas financeiras",
+    "descricao": "Juros de antecipação de recebíveis",
+    "valor": 2593.58,
+    "centroCusto": "Financeiro"
+  },
+  {
+    "id": "L-00037",
+    "data": "2026-09-16",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 53433 · Supermercado Melo Comércio Ltda",
+    "valor": 13113.12,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00038",
+    "data": "2026-09-16",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 5000 · Metalúrgica Martins Comércio Ltda",
+    "valor": 13666.69,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00039",
+    "data": "2026-09-16",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 5937 · Mercado Barros S.A.",
+    "valor": 12097.29,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00040",
+    "data": "2026-09-17",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 21526 · Auto Posto Franco Ltda",
+    "valor": 26895.8,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00041",
+    "data": "2026-09-17",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 44533 · Metalúrgica Braga ME",
+    "valor": 12905.6,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00042",
+    "data": "2026-09-17",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 81836 · Supermercado Barros Ltda",
+    "valor": 16465.63,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00043",
+    "data": "2026-09-18",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 74470 · Mercado Carvalho ME",
+    "valor": 16549.96,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00044",
+    "data": "2026-09-18",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 15441 · Indústria Metalúrgica Carvalho Ltda",
+    "valor": 52704.92,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00045",
+    "data": "2026-09-18",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 58143 · Oficina Mecânica Franco ME",
+    "valor": 31065.32,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00046",
+    "data": "2026-09-18",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 41829 · Souza S.A.",
+    "valor": 37535.93,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00047",
+    "data": "2026-09-18",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 60327 · Martins-Barros",
+    "valor": 23403.44,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00048",
+    "data": "2026-09-18",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 52852 · Pereira, Saraiva e Xavier",
+    "valor": 15057.99,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00049",
+    "data": "2026-09-18",
+    "tipo": "Despesa",
+    "categoria": "Energia e utilidades",
+    "descricao": "Telefonia e internet",
+    "valor": 4361.81,
+    "centroCusto": "Administrativo"
+  },
+  {
+    "id": "L-00050",
+    "data": "2026-09-19",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 64917 · Auto Posto Albuquerque Ltda",
+    "valor": 55500.54,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00051",
+    "data": "2026-09-19",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 6630 · Auto Center Barros Ltda",
+    "valor": 7116.4,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00052",
+    "data": "2026-09-19",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 64351 · Reis-Moreira",
+    "valor": 13179.66,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00053",
+    "data": "2026-09-19",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 69836 · Franco LTDA",
+    "valor": 32717.46,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00054",
+    "data": "2026-09-20",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 42760 · Posto Souza Comércio Ltda",
+    "valor": 45809.14,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00055",
+    "data": "2026-09-20",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 16957 · Posto Silva Ltda",
+    "valor": 47598.24,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00056",
+    "data": "2026-09-20",
+    "tipo": "Despesa",
+    "categoria": "Folha de pagamento",
+    "descricao": "Adiantamento salarial",
+    "valor": 81508.25,
+    "centroCusto": "Administrativo"
+  },
+  {
+    "id": "L-00057",
+    "data": "2026-09-20",
+    "tipo": "Despesa",
+    "categoria": "Impostos",
+    "descricao": "ICMS a recolher",
+    "valor": 56955.63,
+    "centroCusto": "Financeiro"
+  },
+  {
+    "id": "L-00058",
+    "data": "2026-09-20",
+    "tipo": "Despesa",
+    "categoria": "Fretes",
+    "descricao": "CT-e 342225 · Transportes Albuquerque ME",
+    "valor": 8720.97,
+    "centroCusto": "Logística"
+  },
+  {
+    "id": "L-00059",
+    "data": "2026-09-21",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 33376 · Mercado Melo ME",
+    "valor": 53307.42,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00060",
+    "data": "2026-09-21",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 37793 · Metalúrgica Martins Comércio Ltda",
+    "valor": 20449.88,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00061",
+    "data": "2026-09-21",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 60190 · Saraiva, Braga e Melo",
+    "valor": 15344.97,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00062",
+    "data": "2026-09-22",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 97577 · Posto Albuquerque ME",
+    "valor": 44790.93,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00063",
+    "data": "2026-09-22",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 28163 · Construtora Albuquerque Comércio Ltda",
+    "valor": 23587.43,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00064",
+    "data": "2026-09-23",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 85028 · Restaurante Pereira ME",
+    "valor": 36511.11,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00065",
+    "data": "2026-09-23",
+    "tipo": "Despesa",
+    "categoria": "Fretes",
+    "descricao": "CT-e 114005 · Transportes Nogueira Ltda",
+    "valor": 9772.08,
+    "centroCusto": "Logística"
+  },
+  {
+    "id": "L-00066",
+    "data": "2026-09-24",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 69068 · Construtora Nogueira Ltda",
+    "valor": 51772.04,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00067",
+    "data": "2026-09-24",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 56312 · Transportes Souza Comércio Ltda",
+    "valor": 39368.16,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00068",
+    "data": "2026-09-24",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 60443 · Mercado Martins S.A.",
+    "valor": 33844.54,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00069",
+    "data": "2026-09-24",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 89218 · Costa-Macedo",
+    "valor": 15172.1,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00070",
+    "data": "2026-09-25",
+    "tipo": "Despesa",
+    "categoria": "Impostos",
+    "descricao": "PIS/COFINS",
+    "valor": 30328.31,
+    "centroCusto": "Financeiro"
+  },
+  {
+    "id": "L-00071",
+    "data": "2026-09-25",
+    "tipo": "Despesa",
+    "categoria": "Fretes",
+    "descricao": "CT-e 954161 · Transportes Nogueira Ltda",
+    "valor": 9330.73,
+    "centroCusto": "Logística"
+  },
+  {
+    "id": "L-00072",
+    "data": "2026-09-26",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 12994 · Mercado Silva S.A.",
+    "valor": 25214.31,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00073",
+    "data": "2026-09-26",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 11590 · Construtora Barros S.A.",
+    "valor": 18367.27,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00074",
+    "data": "2026-09-26",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 4621 · Mercado Franco Comércio Ltda",
+    "valor": 11394.01,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00075",
+    "data": "2026-09-26",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 73221 · Barros, Martins e Oliveira",
+    "valor": 16333.6,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00076",
+    "data": "2026-09-26",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 11173 · Albuquerque Comércio",
+    "valor": 15389.44,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00077",
+    "data": "2026-09-26",
+    "tipo": "Despesa",
+    "categoria": "Marketing",
+    "descricao": "Patrocínio regional",
+    "valor": 11280.35,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00078",
+    "data": "2026-09-28",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 4184 · Cantina Nogueira ME",
+    "valor": 6454.96,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00079",
+    "data": "2026-09-28",
+    "tipo": "Despesa",
+    "categoria": "Despesas financeiras",
+    "descricao": "Tarifas bancárias",
+    "valor": 1573.83,
+    "centroCusto": "Financeiro"
+  },
+  {
+    "id": "L-00080",
+    "data": "2026-09-29",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 73504 · Cantina Franco S.A.",
+    "valor": 17593.37,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00081",
+    "data": "2026-09-29",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 17224 · Mercado Silva S.A.",
+    "valor": 38170.88,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00082",
+    "data": "2026-09-29",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 3682 · Transportadora Souza S.A.",
+    "valor": 6976.91,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00083",
+    "data": "2026-09-29",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 40204 · Souza EIRELI",
+    "valor": 33182.4,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00084",
+    "data": "2026-09-29",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 99425 · Melo-Barros",
+    "valor": 24601.12,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00085",
+    "data": "2026-09-29",
+    "tipo": "Despesa",
+    "categoria": "Marketing",
+    "descricao": "Material de ponto de venda",
+    "valor": 12288.83,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00086",
+    "data": "2026-09-30",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 45006 · Auto Center Moraes Comércio Ltda",
+    "valor": 49601.27,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00087",
+    "data": "2026-09-30",
+    "tipo": "Receita",
+    "categoria": "Receitas financeiras",
+    "descricao": "Rendimento de aplicação financeira",
+    "valor": 5976.76,
+    "centroCusto": "Financeiro"
+  },
+  {
+    "id": "L-00088",
+    "data": "2026-09-30",
+    "tipo": "Despesa",
+    "categoria": "Fretes",
+    "descricao": "CT-e 600705 · Transportes Souza Comércio Ltda",
+    "valor": 4888.82,
+    "centroCusto": "Logística"
+  },
+  {
+    "id": "L-00089",
+    "data": "2026-10-01",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 94147 · Cantina Oliveira Comércio Ltda",
+    "valor": 45569.16,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00090",
+    "data": "2026-10-01",
+    "tipo": "Despesa",
+    "categoria": "Fretes",
+    "descricao": "CT-e 725298 · Transportes Macedo Comércio Ltda",
+    "valor": 7390.55,
+    "centroCusto": "Logística"
+  },
+  {
+    "id": "L-00091",
+    "data": "2026-10-02",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 20072 · Restaurante Macedo Comércio Ltda",
+    "valor": 34262.58,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00092",
+    "data": "2026-10-02",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 54157 · Drogaria Saraiva S.A.",
+    "valor": 37563.52,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00093",
+    "data": "2026-10-02",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 79069 · Drogaria Melo Comércio Ltda",
+    "valor": 46860.85,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00094",
+    "data": "2026-10-02",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 48700 · Supermercado Oliveira Comércio Ltda",
+    "valor": 17395.53,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00095",
+    "data": "2026-10-02",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 44631 · Transportadora Braga Comércio Ltda",
+    "valor": 34473.79,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00096",
+    "data": "2026-10-02",
+    "tipo": "Despesa",
+    "categoria": "Fretes",
+    "descricao": "CT-e 589400 · Transportadora Souza S.A.",
+    "valor": 7524.84,
+    "centroCusto": "Logística"
+  },
+  {
+    "id": "L-00097",
+    "data": "2026-10-03",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 40088 · Santos LTDA",
+    "valor": 32187.79,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00098",
+    "data": "2026-10-04",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 42303 · Mercado Melo ME",
+    "valor": 57241.9,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00099",
+    "data": "2026-10-04",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 26445 · Posto Souza ME",
+    "valor": 55658.72,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00100",
+    "data": "2026-10-04",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 96371 · Barros-Santos",
+    "valor": 36615.67,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00101",
+    "data": "2026-10-04",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 46180 · Xavier, Albuquerque e Costa",
+    "valor": 34080.73,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00102",
+    "data": "2026-10-04",
+    "tipo": "Despesa",
+    "categoria": "Marketing",
+    "descricao": "Material de ponto de venda",
+    "valor": 10168.08,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00103",
+    "data": "2026-10-05",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 85651 · Farmácia Santos ME",
+    "valor": 12297.91,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00104",
+    "data": "2026-10-05",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 26729 · Construtora Santos Ltda",
+    "valor": 31840.16,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00105",
+    "data": "2026-10-05",
+    "tipo": "Despesa",
+    "categoria": "Folha de pagamento",
+    "descricao": "Salários de setembro",
+    "valor": 224231.84,
+    "centroCusto": "Administrativo"
+  },
+  {
+    "id": "L-00106",
+    "data": "2026-10-05",
+    "tipo": "Despesa",
+    "categoria": "Aluguel",
+    "descricao": "Aluguel do galpão e do escritório",
+    "valor": 38500,
+    "centroCusto": "Administrativo"
+  },
+  {
+    "id": "L-00107",
+    "data": "2026-10-06",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 40376 · Construtora Nogueira Comércio Ltda",
+    "valor": 43077.65,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00108",
+    "data": "2026-10-06",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 81001 · Oficina Mecânica Reis Ltda",
+    "valor": 47550.37,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00109",
+    "data": "2026-10-06",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 9975 · Restaurante Santos Ltda",
+    "valor": 6830.57,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00110",
+    "data": "2026-10-06",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 91061 · Batista-Moreira",
+    "valor": 22511.39,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00111",
+    "data": "2026-10-07",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 50429 · Xavier-Oliveira",
+    "valor": 32886.75,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00112",
+    "data": "2026-10-07",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 79147 · Melo e Associados",
+    "valor": 29828.13,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00113",
+    "data": "2026-10-08",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 67197 · Saraiva e Associados",
+    "valor": 16766.27,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00114",
+    "data": "2026-10-08",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 40384 · Pereira, Santos e Braga",
+    "valor": 19831.37,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00115",
+    "data": "2026-10-09",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 19647 · Mercado Moreira Comércio Ltda",
+    "valor": 29758.8,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00116",
+    "data": "2026-10-09",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 3730 · Posto Souza ME",
+    "valor": 15299.56,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00117",
+    "data": "2026-10-10",
+    "tipo": "Despesa",
+    "categoria": "Impostos",
+    "descricao": "ISS",
+    "valor": 4344.42,
+    "centroCusto": "Financeiro"
+  },
+  {
+    "id": "L-00118",
+    "data": "2026-10-10",
+    "tipo": "Despesa",
+    "categoria": "Fretes",
+    "descricao": "CT-e 102284 · Transportes Nogueira Ltda",
+    "valor": 7930.9,
+    "centroCusto": "Logística"
+  },
+  {
+    "id": "L-00119",
+    "data": "2026-10-10",
+    "tipo": "Despesa",
+    "categoria": "Fretes",
+    "descricao": "CT-e 671019 · Transportadora Franco ME",
+    "valor": 8614.24,
+    "centroCusto": "Logística"
+  },
+  {
+    "id": "L-00120",
+    "data": "2026-10-10",
+    "tipo": "Despesa",
+    "categoria": "Fretes",
+    "descricao": "CT-e 968070 · Transportes Saraiva ME",
+    "valor": 7072.65,
+    "centroCusto": "Logística"
+  },
+  {
+    "id": "L-00121",
+    "data": "2026-10-11",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 23030 · Braga e Associados",
+    "valor": 12448.29,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00122",
+    "data": "2026-10-12",
+    "tipo": "Despesa",
+    "categoria": "Energia e utilidades",
+    "descricao": "Energia elétrica",
+    "valor": 14093.84,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00123",
+    "data": "2026-10-14",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 40901 · Supermercado Silva Ltda",
+    "valor": 20873.68,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00124",
+    "data": "2026-10-15",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 45784 · Supermercado Macedo Comércio Ltda",
+    "valor": 51466.09,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00125",
+    "data": "2026-10-15",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 9362 · Construtora Carvalho Ltda",
+    "valor": 7583.84,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00126",
+    "data": "2026-10-15",
+    "tipo": "Receita",
+    "categoria": "Receitas financeiras",
+    "descricao": "Juros recebidos de clientes",
+    "valor": 1195.05,
+    "centroCusto": "Financeiro"
+  },
+  {
+    "id": "L-00127",
+    "data": "2026-10-15",
+    "tipo": "Despesa",
+    "categoria": "Energia e utilidades",
+    "descricao": "Água e esgoto",
+    "valor": 2896.16,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00128",
+    "data": "2026-10-15",
+    "tipo": "Despesa",
+    "categoria": "Despesas financeiras",
+    "descricao": "Juros de antecipação de recebíveis",
+    "valor": 3023.4,
+    "centroCusto": "Financeiro"
+  },
+  {
+    "id": "L-00129",
+    "data": "2026-10-16",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 68586 · Mercado Martins S.A.",
+    "valor": 12861.88,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00130",
+    "data": "2026-10-16",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 68571 · Transportes Silva ME",
+    "valor": 51425.31,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00131",
+    "data": "2026-10-16",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 2924 · Mercado Silva S.A.",
+    "valor": 13717.81,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00132",
+    "data": "2026-10-16",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 33154 · Moraes-Braga",
+    "valor": 33168.51,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00133",
+    "data": "2026-10-16",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 62161 · Reis S.A.",
+    "valor": 27597.25,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00134",
+    "data": "2026-10-17",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 1748 · Restaurante Moreira S.A.",
+    "valor": 9175.85,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00135",
+    "data": "2026-10-17",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 69497 · Martins, Martins e Melo",
+    "valor": 14914.3,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00136",
+    "data": "2026-10-18",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 32604 · Indústria Metalúrgica Nogueira S.A.",
+    "valor": 22364.68,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00137",
+    "data": "2026-10-18",
+    "tipo": "Despesa",
+    "categoria": "Energia e utilidades",
+    "descricao": "Telefonia e internet",
+    "valor": 4322.83,
+    "centroCusto": "Administrativo"
+  },
+  {
+    "id": "L-00138",
+    "data": "2026-10-18",
+    "tipo": "Despesa",
+    "categoria": "Fretes",
+    "descricao": "CT-e 958159 · Transportes Saraiva ME",
+    "valor": 7737.33,
+    "centroCusto": "Logística"
+  },
+  {
+    "id": "L-00139",
+    "data": "2026-10-19",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 72621 · Silva, Souza e Silva",
+    "valor": 31535.46,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00140",
+    "data": "2026-10-19",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 39958 · Batista, Franco e Silva",
+    "valor": 23456.15,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00141",
+    "data": "2026-10-20",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 4472 · Mercado Moreira S.A.",
+    "valor": 12427.78,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00142",
+    "data": "2026-10-20",
+    "tipo": "Despesa",
+    "categoria": "Folha de pagamento",
+    "descricao": "Adiantamento salarial",
+    "valor": 83203.59,
+    "centroCusto": "Administrativo"
+  },
+  {
+    "id": "L-00143",
+    "data": "2026-10-20",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 77660 · Souza-Santos",
+    "valor": 25513.04,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00144",
+    "data": "2026-10-20",
+    "tipo": "Despesa",
+    "categoria": "Impostos",
+    "descricao": "ICMS a recolher",
+    "valor": 66464.93,
+    "centroCusto": "Financeiro"
+  },
+  {
+    "id": "L-00145",
+    "data": "2026-10-21",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 76751 · Supermercado Martins Ltda",
+    "valor": 57835.64,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00146",
+    "data": "2026-10-21",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 19765 · Posto Souza ME",
+    "valor": 45669.64,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00147",
+    "data": "2026-10-22",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 99370 · Silva-Reis",
+    "valor": 16379.91,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00148",
+    "data": "2026-10-23",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 73589 · Indústria Metalúrgica Nogueira S.A.",
+    "valor": 38650.08,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00149",
+    "data": "2026-10-23",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 22661 · Macedo LTDA",
+    "valor": 12689.3,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00150",
+    "data": "2026-10-23",
+    "tipo": "Despesa",
+    "categoria": "Marketing",
+    "descricao": "Patrocínio regional",
+    "valor": 9216.62,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00151",
+    "data": "2026-10-24",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 15911 · Construtora Souza Comércio Ltda",
+    "valor": 25141.91,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00152",
+    "data": "2026-10-25",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 18596 · Posto Silva Ltda",
+    "valor": 43600.45,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00153",
+    "data": "2026-10-25",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 34002 · Mercado Moreira S.A.",
+    "valor": 35597.67,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00154",
+    "data": "2026-10-25",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 6840 · Mercado Xavier Comércio Ltda",
+    "valor": 6455.55,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00155",
+    "data": "2026-10-25",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 68304 · Franco S.A.",
+    "valor": 26817.95,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00156",
+    "data": "2026-10-25",
+    "tipo": "Despesa",
+    "categoria": "Impostos",
+    "descricao": "PIS/COFINS",
+    "valor": 32010.27,
+    "centroCusto": "Financeiro"
+  },
+  {
+    "id": "L-00157",
+    "data": "2026-10-26",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 86709 · Mercado Xavier Comércio Ltda",
+    "valor": 55094.2,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00158",
+    "data": "2026-10-26",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 90834 · Restaurante Santos Ltda",
+    "valor": 30800.87,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00159",
+    "data": "2026-10-26",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 50893 · Transportes Souza Comércio Ltda",
+    "valor": 31924.82,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00160",
+    "data": "2026-10-28",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 44967 · Barros e Associados",
+    "valor": 20625.86,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00161",
+    "data": "2026-10-28",
+    "tipo": "Despesa",
+    "categoria": "Fretes",
+    "descricao": "CT-e 405869 · Transportes Silva ME",
+    "valor": 7649.29,
+    "centroCusto": "Logística"
+  },
+  {
+    "id": "L-00162",
+    "data": "2026-10-28",
+    "tipo": "Despesa",
+    "categoria": "Despesas financeiras",
+    "descricao": "Tarifas bancárias",
+    "valor": 1431.65,
+    "centroCusto": "Financeiro"
+  },
+  {
+    "id": "L-00163",
+    "data": "2026-10-30",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 52254 · Transportadora Reis ME",
+    "valor": 53011.58,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00164",
+    "data": "2026-10-30",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 69196 · Cantina Oliveira Comércio Ltda",
+    "valor": 17509.05,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00165",
+    "data": "2026-10-31",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 4156 · Auto Posto Albuquerque Ltda",
+    "valor": 13931.75,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00166",
+    "data": "2026-10-31",
+    "tipo": "Receita",
+    "categoria": "Receitas financeiras",
+    "descricao": "Rendimento de aplicação financeira",
+    "valor": 3631.67,
+    "centroCusto": "Financeiro"
+  },
+  {
+    "id": "L-00167",
+    "data": "2026-11-01",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 35620 · Oficina Mecânica Macedo Comércio Ltda",
+    "valor": 23933.84,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00168",
+    "data": "2026-11-01",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 42368 · Auto Posto Martins Comércio Ltda",
+    "valor": 26542.31,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00169",
+    "data": "2026-11-02",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 22745 · Transportadora Franco ME",
+    "valor": 47585.72,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00170",
+    "data": "2026-11-02",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 82131 · Transportadora Pereira Comércio Ltda",
+    "valor": 19387.43,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00171",
+    "data": "2026-11-02",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 6931 · Transportadora Reis Ltda",
+    "valor": 17741.8,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00172",
+    "data": "2026-11-02",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 51626 · Franco EIRELI",
+    "valor": 21757.49,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00173",
+    "data": "2026-11-02",
+    "tipo": "Despesa",
+    "categoria": "Fretes",
+    "descricao": "CT-e 627661 · Transportadora Santos S.A.",
+    "valor": 3865.93,
+    "centroCusto": "Logística"
+  },
+  {
+    "id": "L-00174",
+    "data": "2026-11-03",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 35139 · Construtora Albuquerque Comércio Ltda",
+    "valor": 25164.38,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00175",
+    "data": "2026-11-03",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 3810 · Auto Center Franco Comércio Ltda",
+    "valor": 8846.05,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00176",
+    "data": "2026-11-03",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 2215 · Mercado Braga Comércio Ltda",
+    "valor": 15404,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00177",
+    "data": "2026-11-04",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 57534 · Transportadora Pereira Comércio Ltda",
+    "valor": 15275.11,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00178",
+    "data": "2026-11-04",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 63760 · Metalúrgica Santos Comércio Ltda",
+    "valor": 44029.68,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00179",
+    "data": "2026-11-04",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 37480 · Moreira LTDA",
+    "valor": 17648.13,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00180",
+    "data": "2026-11-05",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 34154 · Oficina Mecânica Macedo S.A.",
+    "valor": 37435.08,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00181",
+    "data": "2026-11-05",
+    "tipo": "Despesa",
+    "categoria": "Folha de pagamento",
+    "descricao": "Salários de outubro",
+    "valor": 213566.9,
+    "centroCusto": "Administrativo"
+  },
+  {
+    "id": "L-00182",
+    "data": "2026-11-05",
+    "tipo": "Despesa",
+    "categoria": "Aluguel",
+    "descricao": "Aluguel do galpão e do escritório",
+    "valor": 38500,
+    "centroCusto": "Administrativo"
+  },
+  {
+    "id": "L-00183",
+    "data": "2026-11-06",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 59390 · Indústria Metalúrgica Nogueira ME",
+    "valor": 22052.4,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00184",
+    "data": "2026-11-06",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 28442 · Drogaria Batista S.A.",
+    "valor": 17576.99,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00185",
+    "data": "2026-11-06",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 54414 · Indústria Metalúrgica Braga Comércio Ltda",
+    "valor": 47273.85,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00186",
+    "data": "2026-11-06",
+    "tipo": "Despesa",
+    "categoria": "Fretes",
+    "descricao": "CT-e 142524 · Transportes Albuquerque Comércio Ltda",
+    "valor": 6154.97,
+    "centroCusto": "Logística"
+  },
+  {
+    "id": "L-00187",
+    "data": "2026-11-07",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 62674 · Restaurante Santos Ltda",
+    "valor": 39806.18,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00188",
+    "data": "2026-11-08",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 56132 · Cantina Franco Comércio Ltda",
+    "valor": 39801.09,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00189",
+    "data": "2026-11-08",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 2706 · Oficina Mecânica Reis Ltda",
+    "valor": 16334.49,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00190",
+    "data": "2026-11-09",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 18639 · Carvalho-Albuquerque",
+    "valor": 24700.63,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00191",
+    "data": "2026-11-10",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 44846 · Metalúrgica Melo Comércio Ltda",
+    "valor": 21014.5,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00192",
+    "data": "2026-11-10",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 9238 · Construtora Santos Ltda",
+    "valor": 19874.37,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00193",
+    "data": "2026-11-10",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 6908 · Transportadora Reis Ltda",
+    "valor": 16738.62,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00194",
+    "data": "2026-11-10",
+    "tipo": "Despesa",
+    "categoria": "Impostos",
+    "descricao": "ISS",
+    "valor": 4193.59,
+    "centroCusto": "Financeiro"
+  },
+  {
+    "id": "L-00195",
+    "data": "2026-11-11",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 44770 · Mercado Franco Comércio Ltda",
+    "valor": 33276.37,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00196",
+    "data": "2026-11-11",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 98580 · Saraiva, Albuquerque e Moreira",
+    "valor": 29077.02,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00197",
+    "data": "2026-11-11",
+    "tipo": "Despesa",
+    "categoria": "Marketing",
+    "descricao": "Anúncios em buscadores",
+    "valor": 13246.12,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00198",
+    "data": "2026-11-12",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 96110 · Restaurante Pereira ME",
+    "valor": 39853.93,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00199",
+    "data": "2026-11-12",
+    "tipo": "Despesa",
+    "categoria": "Energia e utilidades",
+    "descricao": "Energia elétrica",
+    "valor": 18454.99,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00200",
+    "data": "2026-11-14",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 39969 · Transportadora Souza S.A.",
+    "valor": 45648.71,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00201",
+    "data": "2026-11-14",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 60151 · Santos, Martins e Souza",
+    "valor": 26343.37,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00202",
+    "data": "2026-11-14",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 73675 · Saraiva-Moraes",
+    "valor": 17885.07,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00203",
+    "data": "2026-11-14",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 30405 · Reis e Associados",
+    "valor": 18291.46,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00204",
+    "data": "2026-11-14",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 93219 · Braga, Batista e Reis",
+    "valor": 23653.6,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00205",
+    "data": "2026-11-14",
+    "tipo": "Despesa",
+    "categoria": "Marketing",
+    "descricao": "Patrocínio regional",
+    "valor": 7757.7,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00206",
+    "data": "2026-11-15",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 63370 · Mercado Oliveira ME",
+    "valor": 41875.02,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00207",
+    "data": "2026-11-15",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 73649 · Restaurante Macedo Comércio Ltda",
+    "valor": 56612.42,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00208",
+    "data": "2026-11-15",
+    "tipo": "Receita",
+    "categoria": "Receitas financeiras",
+    "descricao": "Juros recebidos de clientes",
+    "valor": 2062.13,
+    "centroCusto": "Financeiro"
+  },
+  {
+    "id": "L-00209",
+    "data": "2026-11-15",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 33608 · Souza LTDA",
+    "valor": 22991.57,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00210",
+    "data": "2026-11-15",
+    "tipo": "Despesa",
+    "categoria": "Energia e utilidades",
+    "descricao": "Água e esgoto",
+    "valor": 2782.4,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00211",
+    "data": "2026-11-15",
+    "tipo": "Despesa",
+    "categoria": "Marketing",
+    "descricao": "Feira do setor",
+    "valor": 9163.79,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00212",
+    "data": "2026-11-15",
+    "tipo": "Despesa",
+    "categoria": "Despesas financeiras",
+    "descricao": "Juros de antecipação de recebíveis",
+    "valor": 3812.1,
+    "centroCusto": "Financeiro"
+  },
+  {
+    "id": "L-00213",
+    "data": "2026-11-17",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 2181 · Drogaria Melo Comércio Ltda",
+    "valor": 9300.65,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00214",
+    "data": "2026-11-17",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 90327 · Moreira-Macedo",
+    "valor": 16095.97,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00215",
+    "data": "2026-11-18",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 13084 · Farmácia Pereira Ltda",
+    "valor": 55593.84,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00216",
+    "data": "2026-11-18",
+    "tipo": "Despesa",
+    "categoria": "Energia e utilidades",
+    "descricao": "Telefonia e internet",
+    "valor": 3942.87,
+    "centroCusto": "Administrativo"
+  },
+  {
+    "id": "L-00217",
+    "data": "2026-11-19",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 59017 · Cantina Reis S.A.",
+    "valor": 39725.83,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00218",
+    "data": "2026-11-19",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 4046 · Construtora Carvalho Ltda",
+    "valor": 14389.91,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00219",
+    "data": "2026-11-19",
+    "tipo": "Despesa",
+    "categoria": "Fretes",
+    "descricao": "CT-e 423461 · Transportadora Reis ME",
+    "valor": 4276.02,
+    "centroCusto": "Logística"
+  },
+  {
+    "id": "L-00220",
+    "data": "2026-11-20",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 86011 · Construtora Costa S.A.",
+    "valor": 28013.59,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00221",
+    "data": "2026-11-20",
+    "tipo": "Despesa",
+    "categoria": "Folha de pagamento",
+    "descricao": "Adiantamento salarial",
+    "valor": 83934.23,
+    "centroCusto": "Administrativo"
+  },
+  {
+    "id": "L-00222",
+    "data": "2026-11-20",
+    "tipo": "Despesa",
+    "categoria": "Impostos",
+    "descricao": "ICMS a recolher",
+    "valor": 69388.35,
+    "centroCusto": "Financeiro"
+  },
+  {
+    "id": "L-00223",
+    "data": "2026-11-21",
+    "tipo": "Despesa",
+    "categoria": "Fretes",
+    "descricao": "CT-e 785603 · Transportes Albuquerque Comércio Ltda",
+    "valor": 5094.54,
+    "centroCusto": "Logística"
+  },
+  {
+    "id": "L-00224",
+    "data": "2026-11-22",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 50753 · Mercado Carvalho ME",
+    "valor": 49025.22,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00225",
+    "data": "2026-11-22",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 63983 · Mercado Moreira Comércio Ltda",
+    "valor": 40550.49,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00226",
+    "data": "2026-11-23",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 26782 · Transportadora Franco ME",
+    "valor": 48587.51,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00227",
+    "data": "2026-11-23",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 5023 · Drogaria Batista S.A.",
+    "valor": 19801.79,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00228",
+    "data": "2026-11-23",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 96876 · Xavier, Souza e Santos",
+    "valor": 12254.06,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00229",
+    "data": "2026-11-24",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 16584 · Auto Center Barros ME",
+    "valor": 12801.28,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00230",
+    "data": "2026-11-24",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 78197 · Saraiva, Moraes e Silva",
+    "valor": 29377.76,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00231",
+    "data": "2026-11-25",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 23652 · Reis, Pereira e Costa",
+    "valor": 26098.06,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00232",
+    "data": "2026-11-25",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 75244 · Macedo, Macedo e Santos",
+    "valor": 21060.12,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00233",
+    "data": "2026-11-25",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 78892 · Silva-Braga",
+    "valor": 23760.6,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00234",
+    "data": "2026-11-25",
+    "tipo": "Despesa",
+    "categoria": "Impostos",
+    "descricao": "PIS/COFINS",
+    "valor": 32272.34,
+    "centroCusto": "Financeiro"
+  },
+  {
+    "id": "L-00235",
+    "data": "2026-11-25",
+    "tipo": "Despesa",
+    "categoria": "Fretes",
+    "descricao": "CT-e 124117 · Transportadora Santos S.A.",
+    "valor": 10035.45,
+    "centroCusto": "Logística"
+  },
+  {
+    "id": "L-00236",
+    "data": "2026-11-26",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 34147 · Construtora Santos Ltda",
+    "valor": 27294.09,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00237",
+    "data": "2026-11-26",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 1338 · Cantina Albuquerque S.A.",
+    "valor": 17260.66,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00238",
+    "data": "2026-11-27",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 33000 · Oficina Mecânica Nogueira ME",
+    "valor": 32929.28,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00239",
+    "data": "2026-11-28",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 25343 · Drogaria Batista S.A.",
+    "valor": 50387.51,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00240",
+    "data": "2026-11-28",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 72250 · Santos, Nogueira e Costa",
+    "valor": 35214.67,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00241",
+    "data": "2026-11-28",
+    "tipo": "Despesa",
+    "categoria": "Despesas financeiras",
+    "descricao": "Tarifas bancárias",
+    "valor": 1401.34,
+    "centroCusto": "Financeiro"
+  },
+  {
+    "id": "L-00242",
+    "data": "2026-11-29",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 36067 · Costa-Batista",
+    "valor": 24564.95,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00243",
+    "data": "2026-11-30",
+    "tipo": "Receita",
+    "categoria": "Receitas financeiras",
+    "descricao": "Rendimento de aplicação financeira",
+    "valor": 4071.03,
+    "centroCusto": "Financeiro"
+  },
+  {
+    "id": "L-00244",
+    "data": "2026-11-30",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 91241 · Macedo-Macedo",
+    "valor": 32192.62,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00245",
+    "data": "2026-11-30",
+    "tipo": "Despesa",
+    "categoria": "Fretes",
+    "descricao": "CT-e 154261 · Transportes Silva ME",
+    "valor": 4768.25,
+    "centroCusto": "Logística"
+  },
+  {
+    "id": "L-00246",
+    "data": "2026-12-01",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 81124 · Construtora Carvalho S.A.",
+    "valor": 53396.5,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00247",
+    "data": "2026-12-01",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 2146 · Supermercado Braga Comércio Ltda",
+    "valor": 6247.17,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00248",
+    "data": "2026-12-02",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 53135 · Supermercado Melo Comércio Ltda",
+    "valor": 33250.26,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00249",
+    "data": "2026-12-03",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 9094 · Cantina Moraes Ltda",
+    "valor": 20896.66,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00250",
+    "data": "2026-12-03",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 5463 · Transportes Albuquerque ME",
+    "valor": 7208.55,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00251",
+    "data": "2026-12-04",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 8883 · Oficina Mecânica Reis Ltda",
+    "valor": 9094.99,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00252",
+    "data": "2026-12-04",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 15628 · Macedo EIRELI",
+    "valor": 13045.9,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00253",
+    "data": "2026-12-05",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 25373 · Posto Nogueira Comércio Ltda",
+    "valor": 13003.18,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00254",
+    "data": "2026-12-05",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 45788 · Transportadora Santos S.A.",
+    "valor": 31145.03,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00255",
+    "data": "2026-12-05",
+    "tipo": "Receita",
+    "categoria": "Prestação de serviços",
+    "descricao": "NFS-e 9200 · Auto Posto Franco S.A.",
+    "valor": 19551.91,
+    "centroCusto": "Serviços"
+  },
+  {
+    "id": "L-00256",
+    "data": "2026-12-05",
+    "tipo": "Despesa",
+    "categoria": "Folha de pagamento",
+    "descricao": "Salários de novembro",
+    "valor": 210996.38,
+    "centroCusto": "Administrativo"
+  },
+  {
+    "id": "L-00257",
+    "data": "2026-12-05",
+    "tipo": "Despesa",
+    "categoria": "Aluguel",
+    "descricao": "Aluguel do galpão e do escritório",
+    "valor": 38500,
+    "centroCusto": "Administrativo"
+  },
+  {
+    "id": "L-00258",
+    "data": "2026-12-07",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 73350 · Construtora Souza Comércio Ltda",
+    "valor": 47923.18,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00259",
+    "data": "2026-12-07",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 93135 · Barros-Nogueira",
+    "valor": 19384.41,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00260",
+    "data": "2026-12-08",
+    "tipo": "Despesa",
+    "categoria": "Marketing",
+    "descricao": "Feira do setor",
+    "valor": 9248.08,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00261",
+    "data": "2026-12-09",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 44473 · Farmácia Souza Comércio Ltda",
+    "valor": 28205.1,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00262",
+    "data": "2026-12-09",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 83064 · Restaurante Batista S.A.",
+    "valor": 42088.27,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00263",
+    "data": "2026-12-09",
+    "tipo": "Despesa",
+    "categoria": "Fornecedores",
+    "descricao": "NF-e 67655 · Santos, Xavier e Santos",
+    "valor": 36052.91,
+    "centroCusto": "Operações"
+  },
+  {
+    "id": "L-00264",
+    "data": "2026-12-09",
+    "tipo": "Despesa",
+    "categoria": "Fretes",
+    "descricao": "CT-e 163028 · Transportadora Reis Ltda",
+    "valor": 7361.63,
+    "centroCusto": "Logística"
+  },
+  {
+    "id": "L-00265",
+    "data": "2026-12-10",
+    "tipo": "Receita",
+    "categoria": "Venda de mercadorias",
+    "descricao": "NF-e 20846 · Mercado Melo ME",
+    "valor": 41147.98,
+    "centroCusto": "Comercial"
+  },
+  {
+    "id": "L-00266",
+    "data": "2026-12-10",
+    "tipo": "Despesa",
+    "categoria": "Impostos",
+    "descricao": "ISS",
+    "valor": 6831.44,
+    "centroCusto": "Financeiro"
+  }
+]
