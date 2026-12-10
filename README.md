@@ -10,6 +10,8 @@ Um assistente de IA para a área de relatórios. A analista descreve o que preci
 | 🖥️ **Protótipo online** | [ricardocisco.github.io/areco-erp](https://ricardocisco.github.io/areco-erp/) (veja [Publicar](#publicar)) |
 | 📄 **Discovery completo** | [`docs/discovery.md`](docs/discovery.md) |
 
+> **Sobre o vídeo:** foi gravado **sem narração**. No dia da entrega eu não estava em casa e não tive como gravar com voz dentro do prazo. Para o vídeo explicar mesmo assim, ele alterna trechos deste README (problema, descobertas, divisão entre pessoa e IA, decisões) com o protótipo funcionando, na ordem do [Roteiro de demonstração](#14-roteiro-de-demonstração). Regravar com narração é a primeira prioridade para continuar (veja a [seção 16](#16-o-que-faria-com-mais-tempo)).
+
 ## Sumário
 
 1. [O problema que escolhi](#1-o-problema-que-escolhi)
@@ -377,14 +379,15 @@ Onde precisei corrigir:
 
 Em ordem de prioridade:
 
-1. **Entrevistas** com 3 a 5 analistas e 2 consultores, e um teste de usabilidade com as três tarefas da hipótese.
-2. **Modelo de linguagem de verdade** no lugar das regras, com o catálogo de campos como contexto, saída estruturada validada contra o catálogo e um conjunto de avaliação com pedidos reais.
-3. **Fila de aprovação** para mudanças compartilhadas: a analista propõe e o consultor aprova, em vez de só bloquear.
-4. **Revisão de duplicatas em lote** para o consultor: agrupar, escolher o oficial e arquivar os demais, com desfazer.
-5. Levar o mesmo padrão (buscar, explicar, rascunhar, revisar, aplicar) para **cadastro de telas e campos**.
-6. **Integrações reais** com OAuth, envio de verdade e um painel de execuções por canal, e **revisão periódica de acessos** (quem tem o quê, avisos antes de vencer).
-7. **Notificações** no sino da barra superior: pedido de acesso para responder, envio esperando aprovação, integração com erro e acesso perto de vencer.
-8. Testes de interface ponta a ponta e auditoria de acessibilidade (WCAG 2.1 AA).
+1. **Vídeo com narração:** regravar o vídeo explicando em voz o problema, as descobertas e cada decisão enquanto o protótipo roda. O vídeo entregue é sem som, pelo motivo explicado no topo.
+2. **Entrevistas** com 3 a 5 analistas e 2 consultores, e um teste de usabilidade com as três tarefas da hipótese.
+3. **Modelo de linguagem de verdade** no lugar das regras, com o catálogo de campos como contexto, saída estruturada validada contra o catálogo e um conjunto de avaliação com pedidos reais.
+4. **Fila de aprovação** para mudanças compartilhadas: a analista propõe e o consultor aprova, em vez de só bloquear.
+5. **Revisão de duplicatas em lote** para o consultor: agrupar, escolher o oficial e arquivar os demais, com desfazer.
+6. Levar o mesmo padrão (buscar, explicar, rascunhar, revisar, aplicar) para **cadastro de telas e campos**.
+7. **Integrações reais** com OAuth, envio de verdade e um painel de execuções por canal, e **revisão periódica de acessos** (quem tem o quê, avisos antes de vencer).
+8. **Notificações** no sino da barra superior: pedido de acesso para responder, envio esperando aprovação, integração com erro e acesso perto de vencer.
+9. Testes de interface ponta a ponta e auditoria de acessibilidade (WCAG 2.1 AA).
 
 ## Dados
 
