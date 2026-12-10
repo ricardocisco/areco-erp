@@ -27,7 +27,7 @@ export function TopBar() {
     <header className="flex h-11 shrink-0 items-center gap-3 bg-chrome px-3 text-chrome-text">
       <button onClick={() => go({ name: 'catalog' })} className="flex items-center gap-2 rounded-md px-1.5 py-1 hover:bg-chrome-hover" aria-label="Ir para o início">
         <span className="flex h-6 w-6 items-center justify-center rounded-sm bg-primary text-xs font-bold">P</span>
-        <span className="text-lg font-semibold tracking-tight">Pier ERP</span>
+        <span className="text-lg font-semibold tracking-tight">Areco ERP</span>
       </button>
       <span className="h-5 w-px bg-chrome-hover" aria-hidden />
       <span className="flex items-center gap-1.5 text-sm text-chrome-muted">
