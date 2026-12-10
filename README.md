@@ -98,7 +98,7 @@ Um painel de assistente dentro da área de relatórios, com cinco trabalhos:
 | **Explicar** | Traduz um relatório para linguagem de negócio: campos, regras, quem mais depende dele | Marcar a explicação como certa ou errada |
 | **Rascunhar** | Monta campos, regras e agrupamento, explica as suposições que fez e gera uma prévia com dados de amostra | Confirmar ou remover cada item, salvar, publicar e escolher quem vê |
 | **Automatizar** | Entende um pedido recorrente ("toda segunda às 8h, me mande a carteira por e-mail"), escolhe o relatório oficial, o agente e o canal, e monta o rascunho da automação com as suposições à vista | Conferir, escolher quem recebe e ativar. Aprovar os envios quando o agente pede |
-| **Consultar e exportar** | Entende um pedido de dados sobre qualquer área (comercial, financeiro, estoque, cadastros), encontra o relatório oficial que responde, preenche período e filtros e mostra o resultado em modo somente leitura, com a interpretação e as suposições à vista | Corrigir a interpretação, escolher as colunas e exportar a planilha, informando a finalidade quando houver dados pessoais |
+| **Consultar e exportar** | Entende um pedido de dados sobre qualquer área (comercial, financeiro, estoque, cadastros), encontra o relatório oficial que responde, preenche período e filtros e mostra o resultado em modo somente leitura, com a interpretação e as suposições à vista | Corrigir a interpretação, escolher o formato (Excel, PDF ou CSV) e as colunas e exportar, informando a finalidade quando houver dados pessoais |
 
 O quarto trabalho é um padrão geral, demonstrado com dois exemplos:
 
@@ -115,6 +115,16 @@ As quatro telas da plataforma no menu lateral funcionam com dados fictícios:
 - **Automações:** um agente lê um relatório publicado e envia o resultado por um canal, no horário (diária, semanal, mensal) ou quando algo acontece. O editor confere tudo enquanto a pessoa edita (agente pausado, módulo não liberado, canal desconectado, destinatário que não vê o relatório, dados pessoais em canal que não aceita) e só deixa ativar sem erros. Cada execução fica registrada; quando o agente pede aprovação, o envio espera com a prévia do texto. Dá para pedir a automação ao agente em português.
 - **Integrações:** e-mail corporativo, Microsoft Teams, WhatsApp Business, Google Planilhas e webhook. Cada conexão diz o que pode fazer e o que nunca faz. Só consultores conectam; desconectar mostra e pausa as automações afetadas; uma conexão com erro aparece no menu e nas automações que dependem dela.
 - **Permissões:** o perfil dá o acesso básico; o resto é pedido com motivo e liberado com prazo (7, 30 ou 90 dias), por quem pode liberar. Ninguém aprova o próprio acesso nem libera o que não tem. Um acesso liberado passa a valer na hora em todas as regras: a Marina, com o fechamento liberado pelo Paulo, consulta pelo agente. Há abas para meus acessos, pedidos, a matriz de pessoas, o que cada agente pode fazer e o histórico.
+
+### Exportar em Excel, PDF ou CSV
+
+Qualquer relatório do catálogo (botão **Exportar** na página do relatório) e os resultados das consultas podem ser exportados em três formatos, com os dados fictícios:
+
+- **Excel (.xlsx):** título, fonte, filtros e quem gerou no topo; cabeçalho colorido e congelado; moeda, datas e porcentagens como números de verdade (o Excel soma e filtra); larguras ajustadas; linha de total em negrito.
+- **PDF:** A4, em paisagem quando há muitas colunas; cabeçalho com empresa, título, fonte, filtros e quem gerou; tabela com o cabeçalho repetido em cada página, números alinhados à direita, subtotal por grupo e total geral; rodapé com "Página N de M" e, se houver dados pessoais, o aviso de LGPD com a finalidade informada.
+- **CSV:** só os dados, com ponto e vírgula e vírgula decimal, para importar em outro sistema.
+
+As regras de antes valem para os três: campos restritos ficam fora do arquivo, dados pessoais só saem para quem pode exportá-los e com finalidade, e toda exportação vai para o registro (na página do relatório, aba Prévia). As cores do PDF e do Excel são lidas dos tokens do sistema de design.
 
 O editor técnico não some: "Ver como consulta" mostra o SQL equivalente, só para leitura, para o consultor.
 
@@ -145,7 +155,7 @@ flowchart TD
 | Alterar consulta usada por outros | Mostra o impacto e sugere a cópia | | Consultor |
 | Marcar como oficial | | | Consultor |
 | Consultar dados prontos (fechamento, clientes) | ✓ em modo somente leitura, a partir do relatório oficial | Confere a interpretação e as suposições | |
-| Exportar planilha | | | Só a pessoa: escolhe as colunas, informa a finalidade se houver dado pessoal e confirma. Fica registrado |
+| Exportar (Excel, PDF ou CSV) | | | Só a pessoa: escolhe o formato e as colunas, informa a finalidade se houver dado pessoal e confirma. Fica registrado |
 | Rascunhar automação | ✓ relatório, agente, canal e horário, com as suposições | Confere a verificação e a prévia do envio | |
 | Ativar, pausar ou excluir automação | | | Quem criou ou um consultor |
 | Enviar quando o agente pede aprovação | Prepara o texto | | Quem criou a automação: aprova ou descarta |
@@ -232,7 +242,6 @@ As falhas podem ser ligadas no menu **Demonstração**, na barra superior.
 | Modelo de IA real e back-end | Fora das regras do desafio. |
 | Gráficos | Escopo novo. |
 | Consulta livre por SQL gerado pela IA | Com a taxa de erro de texto para SQL, números sem fonte validada seriam perigosos. Novas perguntas entram como novos tipos de consulta, ligados a relatórios oficiais. |
-| Exportar em xlsx | O CSV abre no Excel e basta para o padrão. Envios recorrentes por e-mail passam pelas automações, com dono, verificação e registro. |
 
 No protótipo, os itens fora do recorte (os módulos e "Telas e campos") aparecem no menu lateral, esmaecidos, com a explicação ao passar o mouse.
 
@@ -253,7 +262,7 @@ No protótipo, os itens fora do recorte (os módulos e "Telas e campos") aparece
 src/
   design-system/     tokens e componentes base
   data/              tipos, catálogo de campos e dados fictícios
-  lib/               regras puras: permissões, impacto, semelhança, SQL, amostra, explicação, consultas (dataQueries.ts), automações (automation.ts)
+  lib/               regras puras: permissões, impacto, semelhança, SQL, amostra, explicação, consultas (dataQueries.ts), automações (automation.ts), arquivos de exportação (exportFiles.ts)
   state/             store (auditoria, desfazer, falhas simuladas), plataforma (platform.ts) e navegação
   features/
     agent/           interpretação do pedido, conversa, painel e respostas
@@ -291,14 +300,14 @@ Requer Node 18 ou mais recente.
 ```bash
 npm install
 npm run dev        # http://localhost:5173
-npm test           # 26 testes: permissões, acessos liberados, impacto, interpretação, consultas, exportação e automações
+npm test           # 29 testes: permissões, acessos liberados, impacto, interpretação, consultas, automações e exportação em Excel, PDF e CSV
 npm run mock       # regera src/data/mock/*.json com o faker (mesma semente, mesmos arquivos)
 npm run build      # checagem de tipos + build de produção em dist/
 ```
 
-Stack: React 18, TypeScript, Tailwind CSS 3, Vite 5, Vitest, ícones lucide-react e @faker-js/faker (só para gerar os dados). Não há back-end: todos os dados vivem em memória e voltam ao estado inicial ao recarregar a página, ou em **Demonstração → Restaurar dados iniciais**.
+Stack: React 18, TypeScript, Tailwind CSS 3, Vite 5, Vitest, ícones lucide-react, jsPDF com jspdf-autotable (PDF) e write-excel-file (Excel), carregados só na hora de exportar, e @faker-js/faker (só para gerar os dados). Não há back-end: todos os dados vivem em memória e voltam ao estado inicial ao recarregar a página, ou em **Demonstração → Restaurar dados iniciais**.
 
-O download da planilha funciona rodando localmente e no GitHub Pages. Na prévia de artefatos do Claude, o navegador bloqueia downloads: a exportação é registrada e um aviso explica que o arquivo não foi baixado.
+O download do arquivo funciona rodando localmente e no GitHub Pages. Na prévia de artefatos do Claude, o navegador bloqueia downloads: a exportação é registrada e um aviso explica que o arquivo não foi baixado.
 
 ### Publicar
 
@@ -322,12 +331,14 @@ Uns 5 minutos para ver tudo:
 9. **João (vendedor):** peça "Títulos vencidos por cliente". Ele encontra e entende, mas não cria.
 10. **Explicar:** em qualquer relatório, clique em "Explicar". Ligue "Agente falha no meio da tarefa" para ver o erro.
 11. **Fechamento:** como Marina, peça "Fechamento financeiro do mês passado". O agente nega, explica o motivo e diz a quem pedir, sem procurar outro caminho. Troque para **Paulo** (a conversa é limpa) e peça de novo: o fechamento de novembro abre em modo somente leitura, com a fonte oficial, a interpretação, os KPIs e as categorias. Exporte a planilha e veja o registro. Peça "DRE deste mês" para ver o aviso de mês parcial.
-12. **Exportar postos:** como Marina, peça "Exportar clientes que são postos de combustível, com situação, telefone e e-mail". Clique em "Exportar planilha": telefone e e-mail aparecem como dado pessoal, e a finalidade é obrigatória. Troque para **João**: os contatos aparecem mascarados e as colunas pessoais ficam bloqueadas na exportação.
+12. **Exportar postos:** como Marina, peça "Exportar clientes que são postos de combustível, com situação, telefone e e-mail". Clique em "Exportar": telefone e e-mail aparecem como dado pessoal, e a finalidade é obrigatória. Troque para **João**: os contatos aparecem mascarados e as colunas pessoais ficam bloqueadas na exportação.
 
 13. **Pedir acesso:** como Marina, peça "Fechamento financeiro do mês passado" e clique em "Pedir acesso" na resposta negada. Troque para **Paulo**: o menu Permissões mostra 2 pedidos. Aprove o da Marina por 30 dias. Volte para **Marina** e peça de novo: agora o fechamento abre. Em Permissões → Meus acessos, aparece quem liberou e até quando.
 14. **Automação pelo agente:** como Marina, peça "Toda segunda às 8h, me mande a carteira de pedidos por e-mail". O rascunho abre com os campos marcados com ✦, a verificação e a prévia do envio. Repare que o Paulo aparece bloqueado como destinatário: ele não vê a carteira do Comercial, e a automação não pode entregar a ele por fora. Ative e use "Executar agora".
 15. **Aprovação de envio:** como Paulo, abra Automações → "Fechamento do mês para a diretoria" → "Executar agora". O envio espera, com o texto que sairia. Aprove ou descarte.
 16. **Integração e agente (Rafael):** em Integrações, o Google Planilhas está com o acesso vencido e a automação de giro está com erro. Reconecte e veja a automação voltar a ficar ativa. Em Agentes → Agente comercial, desmarque o Microsoft Teams: o aviso lista a automação que vai parar. Em Permissões → Histórico, está tudo registrado.
+
+17. **Exportar formatado:** abra "Carteira de Pedidos por Empresa" e clique em **Exportar**. Gere o PDF (3 páginas, subtotal por empresa e total geral) e o Excel. Como Marina, exporte os postos de combustível com telefone e e-mail em PDF: o rodapé traz o aviso de LGPD com a finalidade.
 
 ## 15. Como usei IA e o que precisei corrigir
 
@@ -346,6 +357,7 @@ Onde precisei corrigir:
 - **Conversa entre perfis (segurança):** a conversa com o agente continuava ao trocar de perfil, e o João podia clicar em "Ver resultado" e abrir o fechamento consultado pelo Paulo. Agora a conversa é limpa ao trocar de perfil, o que estava em andamento é cancelado, e a tela de resultado confere a permissão de novo.
 - **Desfazer entre perfis (segurança):** um aviso com "Desfazer" criado por Rafael continuava na tela depois de trocar para João, que poderia desfazer a ação de outra pessoa. Agora só quem fez a ação desfaz, e os avisos somem ao trocar de perfil.
 - **Plataforma funcional:** pedi que Automações, Integrações e Permissões deixassem de ser itens esmaecidos e funcionassem com dados fictícios: configurar agentes, criar automações com eles e liberar permissões.
+- **Exportar formatado:** pedi Excel e PDF além do CSV. No caminho apareceu um erro antigo: datas sem horário eram lidas em UTC e, no fuso do Brasil, a prévia mostrava o dia anterior. Corrigido em `formatValue`.
 - **Quem aprova (segurança):** as ações da plataforma liam a pessoa atual depois da espera simulada de salvamento. Trocando de perfil durante uma aprovação, a regra era conferida contra a pessoa errada. Agora quem age é identificado no clique.
 - **Resultados repetidos:** o agente listava três relatórios da mesma consulta como opções diferentes. Agora aparece um só, com a contagem das cópias.
 - **Filtro de módulo duplicado** no menu lateral e no catálogo, que podiam ficar diferentes. Ficou só no menu.
