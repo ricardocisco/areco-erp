@@ -7,7 +7,7 @@ Um assistente de IA para a área de relatórios. A analista descreve o que preci
 | | |
 | --- | --- |
 | 🎥 **Vídeo (até 10 min)** | _adicione o link aqui_ |
-| 🖥️ **Protótipo online** | _adicione o link do GitHub Pages aqui_ (veja [Publicar](#publicar)) |
+| 🖥️ **Protótipo online** | [ricardocisco.github.io/areco-erp](https://ricardocisco.github.io/areco-erp/) (veja [Publicar](#publicar)) |
 | 📄 **Discovery completo** | [`docs/discovery.md`](docs/discovery.md) |
 
 ## Sumário
@@ -302,9 +302,9 @@ O download da planilha funciona rodando localmente e no GitHub Pages. Na prévia
 
 ### Publicar
 
-O projeto já está pronto para o GitHub Pages:
+O protótipo está publicado no GitHub Pages em [ricardocisco.github.io/areco-erp](https://ricardocisco.github.io/areco-erp/):
 
-1. No repositório, vá em **Settings → Pages** e escolha **GitHub Actions** como fonte.
+1. No repositório, **Settings → Pages** usa **GitHub Actions** como fonte.
 2. Cada push na `main` roda [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml): testes, build e publicação.
 
 ## 14. Roteiro de demonstração
