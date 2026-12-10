@@ -12,9 +12,12 @@
   },
   "license": "ISC",
   "dependencies": {
+    "jspdf": "4.2.1",
+    "jspdf-autotable": "5.0.9",
     "lucide-react": "^1.89.0",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react-dom": "^18.3.1",
+    "write-excel-file": "4.1.10"
   },
   "devDependencies": {
     "@faker-js/faker": "9.9.0",

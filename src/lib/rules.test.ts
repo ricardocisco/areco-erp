@@ -6,6 +6,7 @@ import { withGrants } from '../state/platform';
 import { checkAutomation, describeTrigger, draftFromAutomation, hasBlockingIssue, nextRun, type AutomationDraft } from './automation';
 import { parsePrompt } from '../features/agent/parse';
 import { computeClosing, mask, periodFromText, toCsv } from './dataQueries';
+import { buildExportFile, formatCell, pdfText, withTotals, type ExportDocument } from './exportFiles';
 import { dependentsOf, describeChange, othersAffected } from './impact';
 import {
   canApproveAccess,
@@ -264,4 +265,50 @@ describe('agentes, automações e acessos', () => {
     expect(parsePrompt('Pedidos com entrega neste mês por vendedor, com margem').kind).toBe('spec');
     expect(parsePrompt('Fechamento financeiro do mês passado').kind).toBe('data');
   });
+});
+
+describe('exportação em Excel, PDF e CSV', () => {
+  const doc: ExportDocument = {
+    title: 'Carteira de teste',
+    source: 'Fonte: teste',
+    details: [],
+    generatedBy: 'Marina Albuquerque',
+    generatedAt: new Date('2026-12-10T09:45:00'),
+    columns: [
+      { id: 'empresa', label: 'Empresa', type: 'text' },
+      { id: 'data', label: 'Data', type: 'date' },
+      { id: 'valor', label: 'Valor', type: 'money' },
+    ],
+    rows: [
+      { empresa: 'Matriz', data: '2026-11-30', valor: 0.1 },
+      { empresa: 'Matriz', data: '2026-12-01', valor: 0.2 },
+      { empresa: 'Filial', data: '2026-12-02', valor: 10 },
+    ],
+    groupBy: 'empresa',
+  };
+
+  it('formata como no Brasil, sem mudar o dia por causa do fuso', () => {
+    expect(formatCell('2026-11-30', 'date')).toBe('30/11/2026');
+    expect(formatCell(-10, 'percent')).toBe('-10,0%');
+    expect(formatCell(null, 'money')).toBe('');
+    expect(pdfText('Variação − 3%')).toBe('Variação - 3%');
+  });
+
+  it('PDF ganha subtotal por grupo e total geral; Excel só o total', () => {
+    const pdf = withTotals(doc, true);
+    expect(pdf.rows).toHaveLength(6);
+    expect(pdf.rows[2]).toMatchObject({ empresa: 'Subtotal Matriz (2 linhas)', valor: 0.3 });
+    expect(pdf.totalRows).toEqual([2, 4, 5]);
+    expect(pdf.rows[5]).toMatchObject({ empresa: 'Total (3 linhas)', valor: 10.3 });
+    const xlsx = withTotals(doc, false);
+    expect(xlsx.rows).toHaveLength(4);
+    expect(xlsx.totalRows).toEqual([3]);
+  });
+
+  it('gera arquivos válidos nos três formatos', async () => {
+    const head = async (blob: Blob, n: number) => new TextDecoder('latin1').decode((await blob.arrayBuffer()).slice(0, n));
+    expect(await head(await buildExportFile('pdf', doc), 5)).toBe('%PDF-');
+    expect(await head(await buildExportFile('xlsx', doc), 2)).toBe('PK');
+    expect(await (await buildExportFile('csv', doc)).text()).toContain('Empresa;Data;Valor');
+  }, 20000);
 });
