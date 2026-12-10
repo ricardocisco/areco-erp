@@ -2,22 +2,30 @@ import { FileDown, ShieldAlert, ShieldCheck } from 'lucide-react';
 import { Badge, Card, CardHeader, EmptyState } from '../../design-system';
 import { userById } from '../../data/seed';
 import { formatDateTime, plural } from '../../lib/format';
+import { canViewReport } from '../../lib/permissions';
 import { useStore } from '../../state/store';
 import { DATA_INTENTS } from '../agent/parse';
 import { Avatar } from '../shared/domain';
 
-export function ExportLog() {
-  const { exports, user } = useStore();
-  const visible = exports.filter((entry) => DATA_INTENTS[entry.kind].permission(user).allowed).reverse();
+export function ExportLog({ reportId }: { reportId?: string } = {}) {
+  const { exports, user, reportById } = useStore();
+  const visible = exports
+    .filter((entry) => !reportId || entry.reportId === reportId)
+    .filter((entry) => {
+      if (entry.kind !== 'relatorio') return DATA_INTENTS[entry.kind].permission(user).allowed;
+      const report = entry.reportId ? reportById(entry.reportId) : undefined;
+      return !!report && canViewReport(user, report);
+    })
+    .reverse();
 
   return (
     <Card>
-      <CardHeader title="Registro de exportações" description="Toda planilha gerada fica registrada: quem exportou, quando, quais colunas e para quê." />
+      <CardHeader title="Registro de exportações" description="Todo arquivo gerado (Excel, PDF ou CSV) fica registrado: quem exportou, quando, quais colunas e para quê." />
       {visible.length === 0 ? (
         <EmptyState
           icon={<FileDown className="h-5 w-5" />}
           title="Nenhuma exportação ainda"
-          description="Quando alguém exportar uma planilha destes dados, o registro aparece aqui. Ver na tela não gera registro; exportar, sim."
+          description={`Quando alguém exportar ${reportId ? 'este relatório' : 'estes dados'}, o registro aparece aqui. Ver na tela não gera registro; exportar, sim.`}
         />
       ) : (
         <ul className="divide-y divide-border">

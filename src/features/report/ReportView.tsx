@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Archive, ArchiveRestore, BadgeCheck, Lock, MoreHorizontal, Pencil, Sparkles } from 'lucide-react';
+import { Archive, ArchiveRestore, BadgeCheck, Download, Lock, MoreHorizontal, Pencil, Sparkles } from 'lucide-react';
 import { Badge, Button, Callout, Card, CardHeader, EmptyState, Popover, Tabs, useToast } from '../../design-system';
 import { ENTITY, GROUP_LABEL, fieldById, filterById } from '../../data/catalog';
 import { userById } from '../../data/seed';
@@ -18,6 +18,8 @@ import { ImpactPanel } from './ImpactPanel';
 import { PreviewTable } from './PreviewTable';
 import { PublishDialog } from './PublishDialog';
 import { SqlView } from './SqlView';
+import { ReportExportDialog } from './ReportExportDialog';
+import { ExportLog } from '../data/ExportLog';
 
 export function ReportView({ id, tab: initialTab = 'visao' }: { id: string; tab?: ReportTab }) {
   const store = useStore();
@@ -27,6 +29,7 @@ export function ReportView({ id, tab: initialTab = 'visao' }: { id: string; tab?
   const toast = useToast();
   const [tab, setTab] = useState<ReportTab>(initialTab);
   const [publishOpen, setPublishOpen] = useState(false);
+  const [exportOpen, setExportOpen] = useState(false);
 
   useEffect(() => setTab(initialTab), [id, initialTab]);
 
@@ -89,6 +92,9 @@ export function ReportView({ id, tab: initialTab = 'visao' }: { id: string; tab?
         <div className="flex shrink-0 items-center gap-2">
           <Button variant="secondary" icon={<Sparkles className="h-4 w-4 text-ai" />} onClick={() => agent.explain(report.id)}>
             Explicar
+          </Button>
+          <Button variant="secondary" icon={<Download className="h-4 w-4" />} onClick={() => setExportOpen(true)} disabled={visibleFieldIds.length === 0}>
+            Exportar
           </Button>
           <Button
             variant="primary"
@@ -248,8 +254,11 @@ export function ReportView({ id, tab: initialTab = 'visao' }: { id: string; tab?
               <PreviewTable spec={spec} fieldIds={visibleFieldIds} />
             </Card>
             <SqlView spec={spec} fieldIds={visibleFieldIds} />
+            <ExportLog reportId={report.id} />
           </div>
         )}
+
+        {exportOpen && <ReportExportDialog report={report} spec={spec} hiddenFields={hiddenFields} onClose={() => setExportOpen(false)} />}
 
         {tab === 'dependencias' && (
           <Card className="p-5">
