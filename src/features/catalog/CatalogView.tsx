@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { ArrowRight, EyeOff, Search, SearchX, Sparkles } from 'lucide-react';
+import { EyeOff, Search, SearchX, Sparkles } from 'lucide-react';
 import { Button, Callout, Card, EmptyState, Input, Segmented, Skeleton } from '../../design-system';
 import { MODULE_LABEL } from '../../data/catalog';
 import { userById } from '../../data/seed';
@@ -10,6 +10,7 @@ import { findSimilarReports, normalize } from '../../lib/similarity';
 import { useNav } from '../../state/nav';
 import { useStore } from '../../state/store';
 import { useAgent } from '../agent/AgentContext';
+import { AskAgentField } from '../agent/AskAgentField';
 import { Avatar, ReportBadges } from '../shared/domain';
 
 type Scope = 'todos' | 'oficiais' | 'meus' | 'arquivados';
@@ -23,7 +24,6 @@ export function CatalogView({ initialModule }: { initialModule?: ModuleId }) {
   // O módulo vem do menu lateral, que é o único lugar onde ele muda.
   const module: ModuleId | 'todos' = initialModule ?? 'todos';
   const [scope, setScope] = useState<Scope>('todos');
-  const [ask, setAsk] = useState('');
 
   // Carregamento simulado ao entrar e ao trocar de perfil.
   useEffect(() => {
@@ -62,11 +62,6 @@ export function CatalogView({ initialModule }: { initialModule?: ModuleId }) {
     .filter((r) => !term || normalize(`${r.title} ${r.code}`).includes(term))
     .sort((a, b) => Number(b.official) - Number(a.official) || b.updatedAt.localeCompare(a.updatedAt));
 
-  const askAgent = (text: string) => {
-    agent.send(text);
-    setAsk('');
-  };
-
   return (
     <div className="mx-auto max-w-6xl px-6 py-5">
       <header className="mb-5">
@@ -78,29 +73,14 @@ export function CatalogView({ initialModule }: { initialModule?: ModuleId }) {
         </p>
       </header>
 
-      {/* Pergunta direta ao agente: o caminho principal para quem não é técnico. */}
-      <form
-        className="mb-4 flex items-center gap-2 rounded-lg border border-ai-border bg-ai-soft/60 p-1.5 pl-3 focus-within:border-ai focus-within:ring-2 focus-within:ring-ai/15"
-        onSubmit={(e) => {
-          e.preventDefault();
-          askAgent(ask);
-        }}
-      >
-        <Sparkles className="h-4 w-4 shrink-0 text-ai" aria-hidden />
-        <label htmlFor="ask" className="sr-only">
-          Descreva o relatório de que você precisa
-        </label>
-        <input
-          id="ask"
-          value={ask}
-          onChange={(e) => setAsk(e.target.value)}
-          placeholder="Do que você precisa? Ex.: pedidos atrasados por cliente"
-          className="h-9 min-w-0 flex-1 bg-transparent text-base text-text placeholder:text-text-subtle focus:outline-none focus-visible:ring-0 focus-visible:ring-offset-0"
-        />
-        <Button type="submit" variant="ai" disabled={!ask.trim()} icon={<ArrowRight className="h-4 w-4" />}>
-          Perguntar
-        </Button>
-      </form>
+      <AskAgentField
+        id="ask"
+        className="mb-4"
+        label="Descreva o relatório de que você precisa"
+        placeholder="Do que você precisa? Ex.: pedidos atrasados por cliente"
+        buttonLabel="Perguntar"
+        onAsk={(text) => agent.send(text)}
+      />
 
       {biggestCluster && scope !== 'arquivados' && (
         <Callout
@@ -169,7 +149,7 @@ export function CatalogView({ initialModule }: { initialModule?: ModuleId }) {
               title={`Nenhum relatório encontrado para "${search}"`}
               description="Talvez ele ainda não exista, ou exista com outro nome. O agente procura pelo significado, não só pelo nome."
               action={
-                <Button variant="ai" icon={<Sparkles className="h-4 w-4" />} onClick={() => askAgent(search)}>
+                <Button variant="ai" icon={<Sparkles className="h-4 w-4" />} onClick={() => agent.send(search)}>
                   Perguntar ao agente
                 </Button>
               }

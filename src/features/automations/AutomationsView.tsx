@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ArrowRight, Clock3, Plus, Sparkles, Workflow } from 'lucide-react';
+import { Clock3, Plus, Workflow } from 'lucide-react';
 import { Button, Callout, Card, EmptyState, Segmented } from '../../design-system';
 import type { Automation } from '../../data/types';
 import { describeNextRun } from '../../lib/automation';
@@ -8,6 +8,7 @@ import { canCreateAutomation, canEditAutomation, canViewReport } from '../../lib
 import { nextAutomationKey, useNav } from '../../state/nav';
 import { useStore } from '../../state/store';
 import { useAgent } from '../agent/AgentContext';
+import { AskAgentField } from '../agent/AskAgentField';
 import { RequestAccessButton } from '../permissions/RequestAccessDialog';
 import { AutomationStatusBadge, Page, PageHeader, RunStatusBadge } from '../platform/shared';
 import { AiMark, Avatar, PermissionLock } from '../shared/domain';
@@ -20,7 +21,6 @@ export function AutomationsView() {
   const { go } = useNav();
   const agent = useAgent();
   const [scope, setScope] = useState<Scope>('todas');
-  const [ask, setAsk] = useState('');
   const create = canCreateAutomation(store.user);
 
   const visible = store.automations.filter((a) => {
@@ -61,29 +61,14 @@ export function AutomationsView() {
       />
 
       {create.allowed && (
-        <form
-          className="mb-4 flex items-center gap-2 rounded-lg border border-ai-border bg-ai-soft/60 p-1.5 pl-3 focus-within:border-ai focus-within:ring-2 focus-within:ring-ai/15"
-          onSubmit={(e) => {
-            e.preventDefault();
-            agent.send(ask);
-            setAsk('');
-          }}
-        >
-          <Sparkles className="h-4 w-4 shrink-0 text-ai" aria-hidden />
-          <label htmlFor="ask-automation" className="sr-only">
-            Descreva a automação
-          </label>
-          <input
-            id="ask-automation"
-            value={ask}
-            onChange={(e) => setAsk(e.target.value)}
-            placeholder="Descreva a automação. Ex.: toda segunda às 8h, mande a carteira de pedidos por e-mail para mim e para o Rafael"
-            className="h-9 min-w-0 flex-1 bg-transparent text-base text-text placeholder:text-text-subtle focus:outline-none"
-          />
-          <Button type="submit" variant="ai" disabled={!ask.trim()} icon={<ArrowRight className="h-4 w-4" />}>
-            Rascunhar
-          </Button>
-        </form>
+        <AskAgentField
+          id="ask-automation"
+          className="mb-4"
+          label="Descreva a automação"
+          placeholder="Descreva a automação. Ex.: toda segunda às 8h, mande a carteira de pedidos por e-mail para mim e para o Rafael"
+          buttonLabel="Rascunhar"
+          onAsk={(text) => agent.send(text)}
+        />
       )}
 
       {waiting.length > 0 && (
